@@ -7,7 +7,7 @@
       <ul>
         <li><NuxtLink to="/">首頁</NuxtLink></li>
         <li><NuxtLink to="/citations">格式</NuxtLink></li>
-        <li><NuxtLink to="https://lex-hare.github.io/" class="secondary">LexHare</NuxtLink></li>
+        <li><NuxtLink to="https://dev.jurahare.org/" class="secondary">JuraHare</NuxtLink></li>
         <ClientOnly>
           <li><ThemeToggle /></li>
         </ClientOnly>

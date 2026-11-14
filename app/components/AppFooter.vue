@@ -8,15 +8,15 @@
     <p>
       <small>
         <a
-          href="https://lex-hare.github.io"
+          href="https://dev.jurahare.org"
           target="_blank"
           rel="noopener"
         >
-          LexHare
+          JuraHare
         </a>
         :&nbsp;·&nbsp;
         <a
-          href="https://github.com/lex-hare/taiwan-law-journals-citation-reader"
+          href="https://github.com/jurahare/taiwan-law-journals-citation-reader"
           target="_blank"
           rel="noopener"
         >

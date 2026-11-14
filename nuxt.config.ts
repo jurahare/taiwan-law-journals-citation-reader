@@ -1,4 +1,4 @@
-const ASSET_BASE_URL = 'https://lex-hare.github.io/favicon'
+const ASSET_BASE_URL = 'https://dev.jurahare.org/favicon'
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-06-28',
@@ -7,7 +7,7 @@ export default defineNuxtConfig({
   modules: ['@nuxt/content', '@nuxt/fonts', '@nuxt/scripts', '@nuxtjs/seo'],
   css: ['@picocss/pico/css/pico.fluid.classless.min.css', '~/assets/css/main.css'],
   site: {
-    url: 'https://lex-hare.github.io',
+    url: 'https://dev.jurahare.org',
     name: '法學期刊引註格式凡例：線上查閱',
     defaultLocale: 'zh-Hant-TW'
   },

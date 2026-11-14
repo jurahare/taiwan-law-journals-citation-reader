@@ -3,7 +3,7 @@
     <!-- 麵包屑：對應 useSchemaOrg 的 defineBreadcrumb -->
     <nav aria-label="麵包屑導覽列">
       <ul>
-        <li><NuxtLink to="https://lex-hare.github.io/">LexHare</NuxtLink></li>
+        <li><NuxtLink to="https://dev.jurahare.org/">JuraHare</NuxtLink></li>
         <li><span aria-current="page">法學期刊引註格式凡例</span></li>
       </ul>
     </nav>
@@ -48,10 +48,10 @@ useSchemaOrg([
   }),
   defineBreadcrumb({
     itemListElement: [
-      { name: 'LexHare', item: 'https://lex-hare.github.io/' },
+      { name: 'JuraHare', item: 'https://dev.jurahare.org/' },
       {
         name: '法學期刊引註格式凡例',
-        item: 'https://lex-hare.github.io/taiwan-law-journals-citation-reader/',
+        item: 'https://dev.jurahare.org/taiwan-law-journals-citation-reader/',
       },
     ],
   }),
