@@ -612,6 +612,7 @@
           "code": "4.13",
           "name": "報紙",
           "description": "電子報請依網頁文獻之格式（4.9）。",
+          "webNote": "原文所指應為 4.10（網頁文獻）；4.9 是轉引著。本站內文照原文呈現，未予更動。",
           "format": "{$authorSurname}: {$articleTitle}, in: {$newspaper}, {$year}/{$month}/{$day}, S. {$page}.",
           "example": "Schmidt: Der Weg zum Bachelor. Tipps für ein erfolgreiches Studium, in: Nürnberger Neuigkeiten, 2019/10/06, S. 19-23."
         },
