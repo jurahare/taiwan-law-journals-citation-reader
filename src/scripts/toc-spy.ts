@@ -25,7 +25,7 @@ function update(): void {
     if (target.getBoundingClientRect().top <= limit) current = target
     else break
   }
-  if (atEnd) current = targets.at(-1)
+  if (atEnd) current = targets[targets.length - 1]
   if (current) mark(current.id)
 }
 
