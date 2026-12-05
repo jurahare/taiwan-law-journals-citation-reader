@@ -6,9 +6,9 @@ This project presents the citation style jointly developed by four TSSCI tier 1 
 
 本專案以網頁呈現臺灣四本法律學門 TSSCI 一級期刊共同制定的引註格式〈國科會人文處法律學門 TSSCI 一級期刊統一格式：法學期刊引註格式凡例（最後修訂時間：2026 年 05 月 18 日）〉，讓使用者不需要查閱 PDF，可以方便地在各種載具上瀏覽網頁。
 
-Please click on <[Law Journals Citation Style Guide](https://dev.jurahare.org/taiwan-law-journals-citation-reader)> to view. The homepage of this website provides a brief introduction to this project, while the search page offers filtering options by language and reference type.
+Please click on <[Law Journals Citation Style Guide](https://dev.jurahare.org/taiwan-law-journals-citation-reader)> to view. The homepage of this website provides a brief introduction to this project, with one page per chapter and full-text search across chapters.
 
-請點選〈[法學期刊引註格式凡例](https://dev.jurahare.org/taiwan-law-journals-citation-reader)〉來查看。這個網站首頁簡要介紹本專案，查詢頁面則提供依語言、依參考文獻類型來顯示的篩選功能。
+請點選〈[法學期刊引註格式凡例](https://dev.jurahare.org/taiwan-law-journals-citation-reader)〉來查看。這個網站首頁簡要介紹本專案，引註格式依章分頁，並可跨章全文搜尋。
 
 > This project is not provided by the NSTC or the TSSCI Tier-1 law journals. It only compiles their announced citation formats to establish a non-official search platform for easy reference. In case of any doubt, please refer to the official announcement documents.
 > 
@@ -22,39 +22,35 @@ Please click on <[Law Journals Citation Style Guide](https://dev.jurahare.org/ta
 
 ### Tech Stack
 
-| 層次     | 技術            |
-| -------- | --------------- |
-| 框架     | Nuxt            |
-| 內容管理 | Nuxt Content V3 |
-| UI       | Pico CSS        |
-| 套件管理 | PNPM            |
+| 層次     | 技術                           |
+| -------- | ------------------------------ |
+| 框架     | Astro（純靜態輸出）            |
+| 樣式     | 自訂 CSS（模仿 Carbon 設計語彙） |
+| 搜尋     | Pagefind                       |
+| 套件管理 | PNPM                           |
+
+需要 Node.js 22.23.4 以上。
+
+```sh
+pnpm install
+pnpm dev      # 開發
+pnpm build    # 建置到 dist/，含搜尋索引
+pnpm verify   # 檢查建置結果
+pnpm preview  # 預覽
+```
 
 ### 目錄結構
 
 ```
-taiwan-law-journals-citation-reader/
-├── app/
-│   ├── assets/
-│   │   └── css/
-│   │       └── main.css             # 全域自訂樣式（dark mode token override 等）
-│   ├── components/
-│   │   ├── AppHeader.vue            # 全站頁首（含非官方聲明 banner）
-│   │   ├── AppFooter.vue            # 全站頁尾（含非官方聲明）
-│   │   ├── ThemeToggle.vue          # 亮暗色模式切換按鈕
-│   │   └── CitationCard.vue         # 單一引註格式卡片
-│   ├── composables/
-│   │   └── useTheme.ts              # 主題切換邏輯（含 localStorage 持久化）
-│   ├── layouts/
-│   │   └── default.vue              # 預設 layout（包含 AppHeader + AppFooter）
-│   └── pages/
-│       ├── index.vue                # 首頁
-│       └── citations/
-│           └── index.vue            # 引註格式總覽（可依分類、依語言，在使用者端篩選）
-├── content/
-│   └── citation-style.json
-├── content.config.ts                # Nuxt Content V3 Collection 定義
-├── nuxt.config.ts
-├── tsconfig.json
-├── package.json
-└── README.md
+src/
+├── data/citation-style.json  # 唯一資料來源
+├── lib/                      # 載入、驗證、章節對照
+├── layouts/
+├── components/
+├── pages/                    # 首頁、各章、舊網址轉址、404
+├── scripts/                  # 漸進增強用的前端 TS
+└── styles/carbon.css
+scripts/verify-build.ts       # 建置後檢查
 ```
+
+架構規範見 [AGENT.md](AGENT.md)。
