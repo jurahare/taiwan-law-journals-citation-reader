@@ -1,4 +1,5 @@
-.nuxt
-.output
+.astro
 dist
 node_modules
+pnpm-lock.yaml
+src/data/citation-style.json

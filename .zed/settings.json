@@ -14,14 +14,6 @@
         }
       }
     },
-    "Vue.js": {
-      "format_on_save": "on",
-      "formatter": {
-        "external": {
-          "command": "prettier"
-        }
-      }
-    },
     "TypeScript": {
       "format_on_save": "on",
       "formatter": {
@@ -39,6 +31,14 @@
       }
     },
     "Markdown": {
+      "format_on_save": "on",
+      "formatter": {
+        "external": {
+          "command": "prettier"
+        }
+      }
+    },
+    "Astro": {
       "format_on_save": "on",
       "formatter": {
         "external": {
