@@ -1,0 +1,168 @@
+/*
+ * Carbon-inspired styles. Not the official Carbon implementation, hence the `jh-` prefix.
+ * Token names follow Carbon v11 (White / Gray 100).
+ */
+@layer reset, tokens, base, layout, components, content, utilities;
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  figure,
+  blockquote,
+  ul,
+  ol,
+  dl,
+  dd {
+    margin: 0;
+  }
+
+  ul[class],
+  ol[class] {
+    padding: 0;
+    list-style: none;
+  }
+
+  button,
+  input {
+    font: inherit;
+    color: inherit;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
+
+@layer tokens {
+  :root {
+    color-scheme: light dark;
+
+    --cds-background: light-dark(#ffffff, #161616);
+    --cds-layer-01: light-dark(#f4f4f4, #262626);
+    --cds-layer-hover-01: light-dark(#e8e8e8, #333333);
+    --cds-layer-selected-01: light-dark(#e0e0e0, #393939);
+    --cds-text-primary: light-dark(#161616, #f4f4f4);
+    --cds-text-secondary: light-dark(#525252, #c6c6c6);
+    --cds-text-helper: light-dark(#6f6f6f, #a8a8a8);
+    --cds-border-subtle-01: light-dark(#c6c6c6, #393939);
+    --cds-border-strong-01: light-dark(#8d8d8d, #6f6f6f);
+    --cds-border-interactive: light-dark(#0f62fe, #4589ff);
+    --cds-link-primary: light-dark(#0f62fe, #78a9ff);
+    --cds-link-primary-hover: light-dark(#0043ce, #a6c8ff);
+    --cds-focus: light-dark(#0f62fe, #ffffff);
+    --cds-support-warning: #f1c21b;
+    --cds-support-info: light-dark(#0043ce, #4589ff);
+    --cds-notification-background-warning: light-dark(#fcf4d6, #393939);
+    --cds-notification-background-info: light-dark(#edf5ff, #393939);
+
+    --cds-spacing-01: 0.125rem;
+    --cds-spacing-02: 0.25rem;
+    --cds-spacing-03: 0.5rem;
+    --cds-spacing-04: 0.75rem;
+    --cds-spacing-05: 1rem;
+    --cds-spacing-06: 1.5rem;
+    --cds-spacing-07: 2rem;
+    --cds-spacing-08: 2.5rem;
+    --cds-spacing-09: 3rem;
+    --cds-spacing-10: 4rem;
+
+    --cds-duration-fast-02: 110ms;
+    --cds-easing-productive: cubic-bezier(0.2, 0, 0.38, 0.9);
+
+    --jh-header-height: 3rem;
+
+    /* UI and body text are sans-serif; citation examples are serif (paper-like). */
+    --jh-font-sans:
+      'IBM Plex Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+    --jh-font-sans-ja: 'IBM Plex Sans', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif;
+    --jh-font-serif:
+      'IBM Plex Serif', 'Noto Serif TC', 'Source Han Serif TC', 'Songti TC', 'PMingLiU', serif;
+    --jh-font-serif-ja:
+      'IBM Plex Serif', 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+    --jh-font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+
+  :root[data-theme='light'] {
+    color-scheme: light;
+  }
+
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :root {
+      --cds-duration-fast-02: 0ms;
+    }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--cds-background);
+    color: var(--cds-text-primary);
+    font-family: var(--jh-font-sans);
+    font-size: 1rem;
+    line-height: 1.75;
+    overflow-wrap: break-word;
+  }
+
+  :lang(ja) {
+    font-family: var(--jh-font-sans-ja);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 400;
+    line-height: 1.35;
+    scroll-margin-top: calc(var(--jh-header-height) + var(--cds-spacing-05));
+  }
+
+  h1 {
+    font-size: 2rem;
+    line-height: 2.5rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+  }
+
+  h4 {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  a {
+    color: var(--cds-link-primary);
+    text-underline-offset: 0.15em;
+  }
+
+  a:hover {
+    color: var(--cds-link-primary-hover);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--cds-focus);
+    outline-offset: -2px;
+  }
+}
