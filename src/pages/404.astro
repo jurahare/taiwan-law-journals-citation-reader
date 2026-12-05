@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import { withBase } from '../lib/url'
+---
+
+<BaseLayout title="找不到頁面｜法學期刊引註格式凡例">
+  <div class="jh-columns">
+    <main class="jh-main" id="main" tabindex="-1">
+      <h1>找不到頁面</h1>
+      <p>網址可能已變更。請由章節選單查找，或<a href={withBase()}>回到首頁</a>。</p>
+    </main>
+  </div>
+</BaseLayout>

@@ -1,0 +1,41 @@
+---
+// The old single-page URL. GitHub Pages has no server redirects, so redirect on the client.
+import { chapters } from '../../lib/citation'
+import { withBase } from '../../lib/url'
+
+const targets = Object.fromEntries(
+  chapters.map(({ meta }) => [meta.code, withBase(`${meta.slug}/`)]),
+)
+const redirect = `(function () {
+  var targets = ${JSON.stringify(targets)}
+  var match = /^#(\\d+)(-\\d+)*$/.exec(location.hash)
+  var target = match && targets[match[1]]
+  location.replace(target ? target + location.hash : ${JSON.stringify(withBase())})
+})()`
+---
+
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>頁面已移動｜法學期刊引註格式凡例</title>
+    <script is:inline set:html={redirect}></script>
+    <noscript><meta http-equiv="refresh" content={`3; url=${withBase()}`} /></noscript>
+  </head>
+  <body>
+    <h1>頁面已移動</h1>
+    <p>引註格式已依章節分頁：</p>
+    <ul>
+      <li><a href={withBase()}>首頁</a></li>
+      {
+        chapters.map(({ meta, title }) => (
+          <li>
+            <a href={withBase(`${meta.slug}/`)}>{title}</a>
+          </li>
+        ))
+      }
+    </ul>
+  </body>
+</html>
