@@ -1,14 +1,53 @@
 ---
+import InlineNotification from '../components/ui/InlineNotification.astro'
+import BaseLayout from '../layouts/BaseLayout.astro'
+import { chapters, citationStyle } from '../lib/citation'
+import { withBase } from '../lib/url'
+
+const source = citationStyle.sourceDataIntroduction
 ---
 
-<!doctype html>
-<html lang="zh-Hant-TW">
-  <head>
-    <meta charset="utf-8" />
-    <title>法學期刊引註格式凡例：線上查閱</title>
-  </head>
-  <body>
-    <h1>法學期刊引註格式凡例：線上查閱</h1>
-    <p>重構中。</p>
-  </body>
-</html>
+<BaseLayout title="法學期刊引註格式凡例：線上查閱" current="home">
+  <div class="jh-columns">
+    <main class="jh-main" id="main" tabindex="-1">
+      <h1>法學期刊引註格式凡例：線上查閱</h1>
+      <p>
+        本專案以網頁呈現臺灣四本法律學門 TSSCI 一級期刊共同制定的引註格式〈{source.supportedBy}
+        {source.project}：{source.name}（最後修訂日期：{source.lastUpdated}）〉，讓使用者不需要查閱
+        PDF，可以方便地在各種載具上瀏覽網頁。
+      </p>
+      <p>資料涵蓋通則及中文、英文、德文、日文及法文等五種語言引註格式，但原文件的致謝部分未包含在內。</p>
+      <InlineNotification kind="info" title="非官方聲明">
+        本網站由個人將公告文件整理為結構化資料，不是官方提供的查詢介面，僅供參考。如有疑義，請以官方公告文件為準。
+      </InlineNotification>
+
+      <h2>瀏覽引註格式</h2>
+      <ul class="jh-tiles">
+        {
+          chapters.map(({ meta, title }) => (
+            <li>
+              <a class="jh-tile" href={withBase(`${meta.slug}/`)}>
+                <span class="jh-tile__title">{title}</span>
+                <span class="jh-tile__meta">{meta.proofread ? '已人工校對' : '未經人工校對'}</span>
+                <span class="jh-tile__arrow" aria-hidden="true">
+                  →
+                </span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+
+      <h2>資料來源</h2>
+      <p>
+        {source.sourceDescription}
+        <a href={source.sourceURI} target="_blank" rel="noopener">查看官方公告文件</a>
+      </p>
+
+      <h2>與官方文件的差異</h2>
+      <ul>
+        {citationStyle.schema.differences.map((item) => <li>{item}</li>)}
+      </ul>
+    </main>
+  </div>
+</BaseLayout>
