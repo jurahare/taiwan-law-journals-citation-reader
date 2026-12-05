@@ -1,0 +1,11 @@
+---
+// The only place data strings are emitted as HTML; they are validated in lib/citation.ts.
+interface Props {
+  html: string
+  tag?: 'p' | 'blockquote'
+}
+
+const { html, tag: Tag = 'p' } = Astro.props
+---
+
+<Tag set:html={html} />

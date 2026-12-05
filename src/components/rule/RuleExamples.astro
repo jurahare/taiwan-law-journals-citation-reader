@@ -1,0 +1,33 @@
+---
+import type { RuleNode } from '../../lib/citation'
+import ExampleList from './ExampleList.astro'
+
+interface Props {
+  rule: RuleNode
+  lang: string
+}
+
+const { rule, lang } = Astro.props
+const { example, multipleTypeExample } = rule
+const plain = typeof example === 'string' || Array.isArray(example) ? example : undefined
+const grouped = example && !plain ? Object.entries(example) : []
+---
+
+{plain && <ExampleList items={plain} lang={lang} />}
+{
+  grouped.map(([label, items]) => (
+    <>
+      <p class="jh-example-label">{label}</p>
+      <ExampleList items={items} lang={lang} />
+    </>
+  ))
+}
+{multipleTypeExample && <p class="jh-example-heading">範例</p>}
+{
+  multipleTypeExample?.map((group) => (
+    <>
+      <p class="jh-example-label">{group.type}</p>
+      <ExampleList items={group.example} lang={lang} />
+    </>
+  ))
+}

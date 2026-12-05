@@ -1,0 +1,39 @@
+---
+import RichText from '../../components/rule/RichText.astro'
+import Rule from '../../components/rule/Rule.astro'
+import InlineNotification from '../../components/ui/InlineNotification.astro'
+import ChapterLayout from '../../layouts/ChapterLayout.astro'
+import { anchorId, asArray, chapters, type ChapterData } from '../../lib/citation'
+
+export function getStaticPaths() {
+  return chapters.map((chapter) => ({ params: { chapter: chapter.meta.slug }, props: { chapter } }))
+}
+
+interface Props {
+  chapter: ChapterData
+}
+
+const { chapter } = Astro.props
+const { node, meta } = chapter
+---
+
+<ChapterLayout chapter={chapter}>
+  <h1 slot="title" id={anchorId(node.code)} data-pagefind-body>
+    <span class="jh-code">{meta.code}</span>
+    {node.name}
+  </h1>
+  <div data-pagefind-body>
+    {
+      !meta.proofread && (
+        <div data-pagefind-ignore>
+          <InlineNotification kind="warning" title="校對狀態提醒">
+            本章由程式自 PDF 擷取，未經人工校對，請以官方公告文件為準。
+          </InlineNotification>
+        </div>
+      )
+    }
+    {asArray(node.description).map((line) => <RichText html={line} />)}
+    {node.webNote && <InlineNotification kind="info" title="本站註">{node.webNote}</InlineNotification>}
+    {node.rule?.map((rule) => <Rule rule={rule} lang={meta.lang} />)}
+  </div>
+</ChapterLayout>

@@ -1,0 +1,21 @@
+---
+import { asArray } from '../../lib/citation'
+import RichText from './RichText.astro'
+
+interface Props {
+  items: string | string[]
+  lang: string
+}
+
+const { items, lang } = Astro.props
+---
+
+{
+  asArray(items).map((item) => (
+    <figure class="jh-example">
+      <div class="jh-example__text" lang={lang}>
+        <RichText tag="blockquote" html={item} />
+      </div>
+    </figure>
+  ))
+}

@@ -506,3 +506,132 @@
     font-size: 0.75rem;
   }
 }
+
+@layer content {
+  .jh-main h1 {
+    margin-bottom: var(--cds-spacing-06);
+  }
+
+  .jh-main h2 {
+    margin-block: var(--cds-spacing-09) var(--cds-spacing-05);
+    padding-top: var(--cds-spacing-05);
+    border-top: 1px solid var(--cds-border-subtle-01);
+  }
+
+  .jh-main h3 {
+    margin-block: var(--cds-spacing-07) var(--cds-spacing-04);
+  }
+
+  .jh-main h4 {
+    margin-block: var(--cds-spacing-06) var(--cds-spacing-03);
+  }
+
+  .jh-main p {
+    margin-block: var(--cds-spacing-04);
+  }
+
+  .jh-code {
+    display: inline-block;
+    margin-right: var(--cds-spacing-02);
+    padding-inline: var(--cds-spacing-03);
+    background: var(--cds-layer-selected-01);
+    color: var(--cds-text-primary);
+    font-family: var(--jh-font-mono);
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.5rem;
+    letter-spacing: 0.02rem;
+    vertical-align: middle;
+  }
+
+  .jh-anchor {
+    margin-left: var(--cds-spacing-03);
+    opacity: 0;
+    text-decoration: none;
+  }
+
+  .jh-rule__heading:hover .jh-anchor,
+  .jh-anchor:focus-visible {
+    opacity: 1;
+  }
+
+  @media (hover: none) {
+    .jh-anchor {
+      opacity: 0.6;
+    }
+  }
+
+  .jh-rule-item {
+    display: flex;
+    align-items: baseline;
+    gap: var(--cds-spacing-04);
+    scroll-margin-top: calc(var(--jh-header-height) + var(--cds-spacing-05));
+  }
+
+  .jh-rule-item__body {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .jh-example-heading,
+  .jh-example-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  .jh-example {
+    display: flex;
+    align-items: flex-start;
+    margin-block: var(--cds-spacing-03);
+    border-left: 2px solid var(--cds-border-strong-01);
+    background: var(--cds-layer-01);
+  }
+
+  .jh-example__text {
+    flex: 1;
+    min-width: 0;
+    padding: var(--cds-spacing-04) var(--cds-spacing-05);
+    font-family: var(--jh-font-serif);
+  }
+
+  /* Overrides the global :lang(ja) sans rule. */
+  .jh-example__text:lang(ja),
+  .jh-example__text :lang(ja) {
+    font-family: var(--jh-font-serif-ja);
+  }
+
+  .jh-notification {
+    margin-block: var(--cds-spacing-05);
+    padding: var(--cds-spacing-02) var(--cds-spacing-05);
+    border-left: 3px solid;
+    font-size: 0.875rem;
+  }
+
+  .jh-notification__title {
+    margin-right: var(--cds-spacing-03);
+  }
+
+  .jh-notification--info {
+    border-left-color: var(--cds-support-info);
+    background: var(--cds-notification-background-info);
+  }
+
+  .jh-notification--warning {
+    border-left-color: var(--cds-support-warning);
+    background: var(--cds-notification-background-warning);
+  }
+
+  .italic {
+    font-style: italic;
+    font-synthesis-style: none;
+  }
+
+  .smallcaps {
+    font-variant-caps: small-caps;
+  }
+
+  .underline {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+}
