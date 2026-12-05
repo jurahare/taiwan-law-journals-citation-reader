@@ -1,2 +1,4 @@
 User-Agent: *
 Disallow:
+
+Sitemap: https://dev.jurahare.org/taiwan-law-journals-citation-reader/sitemap-index.xml

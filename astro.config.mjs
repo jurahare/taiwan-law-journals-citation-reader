@@ -1,4 +1,5 @@
 // @ts-check
+import sitemap from '@astrojs/sitemap'
 import { defineConfig } from 'astro/config'
 
 export default defineConfig({
@@ -9,4 +10,5 @@ export default defineConfig({
   build: { format: 'directory' },
   // Astro 7 defaults to JSX whitespace rules, which would glue inline elements together.
   compressHTML: true,
+  integrations: [sitemap({ filter: (page) => !/\/(citations|404)\/?$/.test(page) })],
 })

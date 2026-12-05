@@ -8,10 +8,19 @@ import '../styles/carbon.css'
 
 interface Props {
   title: string
+  description?: string
+  noindex?: boolean
   current?: string
 }
 
-const { title, current = '' } = Astro.props
+const {
+  title,
+  current = '',
+  description = '非官方的線上管道，可查閱臺灣 TSSCI 一級法學期刊共同制定的〈法學期刊引註格式凡例〉。',
+  noindex = false,
+} = Astro.props
+const canonical = new URL(Astro.url.pathname, Astro.site)
+const favicon = 'https://dev.jurahare.org/favicon'
 ---
 
 <!doctype html>
@@ -21,6 +30,28 @@ const { title, current = '' } = Astro.props
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <script is:inline set:html={themeInit}></script>
     <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {!noindex && <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="法學期刊引註格式凡例：線上查閱" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {!noindex && <meta property="og:url" content={canonical} />}
+    <link rel="apple-touch-icon" sizes="180x180" href={`${favicon}/apple-touch-icon.png`} />
+    <link rel="icon" type="image/png" sizes="32x32" href={`${favicon}/favicon-32x32.png`} />
+    <link rel="icon" type="image/png" sizes="16x16" href={`${favicon}/favicon-16x16.png`} />
+    <link rel="manifest" href={`${favicon}/site.webmanifest`} />
+    {
+      import.meta.env.PROD && (
+        <script
+          is:inline
+          defer
+          src="https://cloud.umami.is/script.js"
+          data-website-id="8da67bd3-77dc-4c05-9f81-a055d5ff6b87"
+        />
+      )
+    }
   </head>
   <body>
     <a class="jh-skip" href="#main">跳到主要內容</a>

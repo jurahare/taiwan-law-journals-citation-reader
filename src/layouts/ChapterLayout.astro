@@ -14,7 +14,11 @@ const { chapter } = Astro.props
 const toc = tocOf(chapter.node)
 ---
 
-<BaseLayout title={`${chapter.title}｜法學期刊引註格式凡例：線上查閱`} current={chapter.meta.slug}>
+<BaseLayout
+  title={`${chapter.title}｜法學期刊引註格式凡例：線上查閱`}
+  description={`〈法學期刊引註格式凡例〉第 ${chapter.meta.code} 章「${chapter.node.name}」的引註格式與範例（非官方線上查閱）。`}
+  current={chapter.meta.slug}
+>
   <div class="jh-columns">
     <main class="jh-main" id="main" tabindex="-1">
       <Breadcrumb current={chapter.title} />
