@@ -166,3 +166,343 @@
     outline-offset: -2px;
   }
 }
+
+@layer layout {
+  .jh-header {
+    color-scheme: dark;
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    height: var(--jh-header-height);
+    background: #161616;
+    color: #f4f4f4;
+    border-bottom: 1px solid #393939;
+  }
+
+  .jh-shell {
+    padding-top: var(--jh-header-height);
+  }
+
+  .jh-page {
+    min-width: 0;
+  }
+
+  .jh-columns {
+    display: flex;
+    justify-content: center;
+    gap: var(--cds-spacing-07);
+    padding-inline: var(--cds-spacing-05);
+  }
+
+  .jh-main {
+    flex: 1;
+    min-width: 0;
+    max-width: 48rem;
+    padding-block: var(--cds-spacing-06) var(--cds-spacing-09);
+  }
+
+  .jh-toc {
+    display: none;
+  }
+
+  .jh-footer {
+    max-width: 48rem;
+    margin-inline: auto;
+    padding: var(--cds-spacing-06) var(--cds-spacing-05);
+    border-top: 1px solid var(--cds-border-subtle-01);
+    color: var(--cds-text-secondary);
+    font-size: 0.875rem;
+  }
+
+  /* Below 66rem (Carbon `lg`) the side nav is an overlay; without JS it stays in flow. */
+  .jh-sidenav {
+    background: var(--cds-background);
+    border-bottom: 1px solid var(--cds-border-subtle-01);
+    padding-block: var(--cds-spacing-05);
+  }
+
+  .js .jh-sidenav {
+    position: fixed;
+    inset: var(--jh-header-height) auto 0 0;
+    z-index: 20;
+    width: 16rem;
+    overflow-y: auto;
+    border-right: 1px solid var(--cds-border-subtle-01);
+    visibility: hidden;
+    transform: translateX(-100%);
+    transition:
+      transform var(--cds-duration-fast-02) var(--cds-easing-productive),
+      visibility var(--cds-duration-fast-02);
+  }
+
+  .js .jh-sidenav[data-open] {
+    visibility: visible;
+    transform: none;
+  }
+
+  .jh-scrim {
+    position: fixed;
+    inset: var(--jh-header-height) 0 0;
+    z-index: 10;
+    background: rgb(0 0 0 / 50%);
+  }
+
+  @media (min-width: 66rem) {
+    .jh-shell {
+      display: grid;
+      grid-template-columns: 16rem minmax(0, 1fr);
+    }
+
+    .jh-sidenav,
+    .js .jh-sidenav {
+      position: sticky;
+      inset: auto;
+      top: var(--jh-header-height);
+      align-self: start;
+      width: auto;
+      height: calc(100dvh - var(--jh-header-height));
+      overflow-y: auto;
+      border: 0;
+      border-right: 1px solid var(--cds-border-subtle-01);
+      visibility: visible;
+      transform: none;
+    }
+
+    .jh-scrim {
+      display: none;
+    }
+
+    .jh-columns {
+      padding-inline: var(--cds-spacing-07);
+    }
+  }
+
+  /* Carbon `xlg`: show the page table of contents on the right. */
+  @media (min-width: 82rem) {
+    .jh-toc {
+      display: block;
+      position: sticky;
+      top: var(--jh-header-height);
+      align-self: start;
+      flex: 0 0 15rem;
+      max-height: calc(100dvh - var(--jh-header-height));
+      overflow-y: auto;
+      padding-block: var(--cds-spacing-06);
+    }
+  }
+}
+
+@layer components {
+  .jh-skip {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 40;
+    padding: var(--cds-spacing-03) var(--cds-spacing-05);
+    background: var(--cds-background);
+    transform: translateY(-150%);
+  }
+
+  .jh-skip:focus {
+    transform: none;
+  }
+
+  .jh-header__name {
+    min-width: 0;
+    padding-inline: var(--cds-spacing-05);
+    overflow: hidden;
+    color: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .jh-header__name small {
+    margin-left: var(--cds-spacing-03);
+    color: #c6c6c6;
+    font-weight: 400;
+  }
+
+  .jh-header__name:hover {
+    color: inherit;
+  }
+
+  .jh-header__actions {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .jh-header__action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--cds-spacing-03);
+    min-width: 3rem;
+    height: calc(var(--jh-header-height) - 1px);
+    padding-inline: var(--cds-spacing-04);
+    border: 0;
+    background: transparent;
+    color: #f4f4f4;
+    font-size: 0.875rem;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  /* The footer also links to the repository. */
+  @media (max-width: 30rem) {
+    .jh-header__external {
+      display: none;
+    }
+  }
+
+  .jh-header__action:hover {
+    background: #333333;
+    color: #f4f4f4;
+  }
+
+  .jh-header__menu {
+    display: none;
+  }
+
+  .js .jh-header__menu {
+    display: inline-flex;
+  }
+
+  @media (min-width: 66rem) {
+    .js .jh-header__menu {
+      display: none;
+    }
+  }
+
+  .jh-sidenav__list {
+    font-size: 0.875rem;
+    line-height: 1.125rem;
+  }
+
+  .jh-sidenav__list--secondary {
+    margin-top: var(--cds-spacing-05);
+    padding-top: var(--cds-spacing-05);
+    border-top: 1px solid var(--cds-border-subtle-01);
+  }
+
+  .jh-sidenav__link {
+    display: block;
+    padding: var(--cds-spacing-04) var(--cds-spacing-05);
+    border-left: 3px solid transparent;
+    color: var(--cds-text-secondary);
+    text-decoration: none;
+  }
+
+  .jh-sidenav__link:hover {
+    background: var(--cds-layer-hover-01);
+    color: var(--cds-text-primary);
+  }
+
+  .jh-sidenav__link[aria-current='page'] {
+    border-left-color: var(--cds-border-interactive);
+    background: var(--cds-layer-selected-01);
+    color: var(--cds-text-primary);
+    font-weight: 600;
+  }
+
+  .jh-breadcrumb__list {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: var(--cds-spacing-05);
+    font-size: 0.75rem;
+  }
+
+  .jh-breadcrumb__list li + li::before {
+    content: '/';
+    padding-inline: var(--cds-spacing-03);
+  }
+
+  .jh-toc__title {
+    margin-bottom: var(--cds-spacing-03);
+    color: var(--cds-text-helper);
+    font-size: 0.75rem;
+  }
+
+  .jh-toc__list {
+    font-size: 0.875rem;
+    line-height: 1.125rem;
+  }
+
+  .jh-toc__link {
+    display: block;
+    padding: var(--cds-spacing-03) var(--cds-spacing-04);
+    border-left: 3px solid transparent;
+    box-shadow: inset 1px 0 var(--cds-border-subtle-01);
+    color: var(--cds-text-secondary);
+    text-decoration: none;
+  }
+
+  .jh-toc__list .jh-toc__list .jh-toc__link {
+    padding-left: var(--cds-spacing-06);
+  }
+
+  .jh-toc__link:hover {
+    color: var(--cds-text-primary);
+  }
+
+  .jh-toc__link[aria-current='location'] {
+    border-left-color: var(--cds-border-interactive);
+    box-shadow: none;
+    color: var(--cds-text-primary);
+    font-weight: 600;
+  }
+
+  .jh-toc-inline {
+    margin-block: var(--cds-spacing-05);
+    background: var(--cds-layer-01);
+  }
+
+  .jh-toc-inline summary {
+    padding: var(--cds-spacing-04) var(--cds-spacing-05);
+    cursor: pointer;
+    font-size: 0.875rem;
+  }
+
+  .jh-toc-inline > ul {
+    padding: 0 var(--cds-spacing-05) var(--cds-spacing-05);
+  }
+
+  @media (min-width: 82rem) {
+    .jh-toc-inline {
+      display: none;
+    }
+  }
+
+  .jh-prevnext {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--cds-spacing-01);
+    margin-top: var(--cds-spacing-09);
+  }
+
+  .jh-prevnext__link {
+    padding: var(--cds-spacing-05);
+    background: var(--cds-layer-01);
+    text-decoration: none;
+  }
+
+  .jh-prevnext__link:hover {
+    background: var(--cds-layer-hover-01);
+  }
+
+  .jh-prevnext__link--next {
+    grid-column: 2;
+    text-align: right;
+  }
+
+  .jh-prevnext__label {
+    display: block;
+    color: var(--cds-text-helper);
+    font-size: 0.75rem;
+  }
+}

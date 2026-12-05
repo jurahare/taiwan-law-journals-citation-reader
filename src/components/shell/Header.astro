@@ -1,0 +1,29 @@
+---
+import { withBase } from '../../lib/url'
+---
+
+<header class="jh-header">
+  <button
+    type="button"
+    class="jh-header__action jh-header__menu"
+    data-sidenav-toggle
+    aria-controls="sidenav"
+    aria-expanded="false"
+    aria-label="章節選單"
+  >
+    <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+      <path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="1.5" fill="none"></path>
+    </svg>
+  </button>
+  <a class="jh-header__name" href={withBase()}>法學期刊引註格式凡例<small>非官方</small></a>
+  <div class="jh-header__actions">
+    <a
+      class="jh-header__action jh-header__external"
+      href="https://github.com/jurahare/taiwan-law-journals-citation-reader"
+      target="_blank"
+      rel="noopener"
+    >
+      GitHub
+    </a>
+  </div>
+</header>

@@ -1,0 +1,35 @@
+---
+import { chapters } from '../../lib/citation'
+import { withBase } from '../../lib/url'
+
+interface Props {
+  slug: string
+}
+
+const index = chapters.findIndex(({ meta }) => meta.slug === Astro.props.slug)
+const prev = chapters[index - 1]
+const next = chapters[index + 1]
+---
+
+<nav class="jh-prevnext" aria-label="上下章">
+  {
+    prev && (
+      <a class="jh-prevnext__link" rel="prev" href={withBase(`${prev.meta.slug}/`)}>
+        <span class="jh-prevnext__label">← 上一章</span>
+        {prev.title}
+      </a>
+    )
+  }
+  {
+    next && (
+      <a
+        class="jh-prevnext__link jh-prevnext__link--next"
+        rel="next"
+        href={withBase(`${next.meta.slug}/`)}
+      >
+        <span class="jh-prevnext__label">下一章 →</span>
+        {next.title}
+      </a>
+    )
+  }
+</nav>

@@ -1,0 +1,40 @@
+---
+import Footer from '../components/shell/Footer.astro'
+import Header from '../components/shell/Header.astro'
+import SideNav from '../components/shell/SideNav.astro'
+import { themeInit } from '../lib/theme-init'
+import '../lib/fonts'
+import '../styles/carbon.css'
+
+interface Props {
+  title: string
+  current?: string
+}
+
+const { title, current = '' } = Astro.props
+---
+
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline set:html={themeInit}></script>
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="jh-skip" href="#main">跳到主要內容</a>
+    <Header />
+    <div class="jh-shell">
+      <SideNav current={current} />
+      <div class="jh-scrim" data-scrim hidden></div>
+      <div class="jh-page" data-page>
+        <slot />
+        <Footer />
+      </div>
+    </div>
+    <script>
+      import '../scripts/sidenav'
+    </script>
+  </body>
+</html>
