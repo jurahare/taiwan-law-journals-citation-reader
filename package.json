@@ -10,6 +10,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
+    "verify": "node scripts/verify-build.ts",
     "format": "prettier --write src scripts astro.config.mjs",
     "format:check": "prettier --check \"{src,scripts}/**/*.{ts,css}\" astro.config.mjs"
   },
