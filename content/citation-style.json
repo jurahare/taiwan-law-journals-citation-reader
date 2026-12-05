@@ -661,7 +661,7 @@
           "rule": [
             {
               "code": "5.1.1",
-              "description": "引註記載資訊的項目、順序、書刊名稱略語等，本小組建議參照現行政大法學評論論文註解範式，以及<span style=\"jp-text\" lang=\"ja\">法律編集者懇話会編『法律文献等の出典の表示方法』(2014)</span>。"
+              "description": "引註記載資訊的項目、順序、書刊名稱略語等，本小組建議參照現行政大法學評論論文註解範式，以及<span class=\"ja-text\" lang=\"ja\">法律編集者懇話会編『法律文献等の出典の表示方法』(2014)</span>。"
             },
             {
               "code": "5.1.2",
@@ -677,7 +677,7 @@
                 },
                 {
                   "code": "5.1.2.3",
-                  "description": "副標題應記載；主、副標題間可以用全形冒號，或照原文使用全形破折號（<span style=\"jp-text\" lang=\"ja\">ダッシュ（全角）—</span>）區分，不使用副標題前後的重複短dash或波浪符號（<span style=\"jp-text\" lang=\"ja\">全角チルダ</span>）；使用全形破折號時，應注意避免與長音符「<span style=\"jp-text\" lang=\"ja\">ー</span>」以及漢字「<span style=\"jp-text\" lang=\"ja\">一</span>」混淆。"
+                  "description": "副標題應記載；主、副標題間可以用全形冒號，或照原文使用全形破折號（<span class=\"ja-text\" lang=\"ja\">ダッシュ（全角）—</span>）區分，不使用副標題前後的重複短dash或波浪符號（<span class=\"ja-text\" lang=\"ja\">全角チルダ</span>）；使用全形破折號時，應注意避免與長音符「<span class=\"ja-text\" lang=\"ja\">ー</span>」以及漢字「<span class=\"ja-text\" lang=\"ja\">一</span>」混淆。"
                 },
                 {
                   "code": "5.1.2.4",
@@ -701,7 +701,7 @@
                 },
                 {
                   "code": "5.1.2.9",
-                  "description": "使用中黑點（<span style=\"jp-text\" lang=\"ja\">．</span>）取代=（多位作者、「国家73巻7=8号1頁」應作「国家73巻7・8号1頁」）。"
+                  "description": "使用中黑點（<span class=\"ja-text\" lang=\"ja\">．</span>）取代=（多位作者、「国家73巻7=8号1頁」應作「国家73巻7・8号1頁」）。"
                 },
                 {
                   "code": "5.1.2.10",
