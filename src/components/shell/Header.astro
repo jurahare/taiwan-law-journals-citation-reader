@@ -18,6 +18,16 @@ import { withBase } from '../../lib/url'
   </button>
   <a class="jh-header__name" href={withBase()}>法學期刊引註格式凡例<small>非官方</small></a>
   <div class="jh-header__actions">
+    <button
+      type="button"
+      class="jh-header__action"
+      data-search-open
+      aria-haspopup="dialog"
+      aria-keyshortcuts="Control+K Meta+K"
+      hidden
+    >
+      搜尋
+    </button>
     <ThemeToggle />
     <a
       class="jh-header__action jh-header__external"

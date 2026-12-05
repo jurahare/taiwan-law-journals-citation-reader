@@ -1,6 +1,7 @@
 ---
 import Footer from '../components/shell/Footer.astro'
 import Header from '../components/shell/Header.astro'
+import Search from '../components/shell/Search.astro'
 import SideNav from '../components/shell/SideNav.astro'
 import { themeInit } from '../lib/theme-init'
 import '../lib/fonts'
@@ -56,6 +57,7 @@ const favicon = 'https://dev.jurahare.org/favicon'
   <body>
     <a class="jh-skip" href="#main">跳到主要內容</a>
     <Header />
+    <Search />
     <div class="jh-shell">
       <SideNav current={current} />
       <div class="jh-scrim" data-scrim hidden></div>
