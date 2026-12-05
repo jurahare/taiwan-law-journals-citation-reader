@@ -670,3 +670,31 @@
     color: var(--cds-link-primary);
   }
 }
+
+@layer components {
+  .jh-copy {
+    flex: none;
+    min-width: 4rem;
+    min-height: 2rem;
+    border: 0;
+    background: transparent;
+    color: var(--cds-link-primary);
+    font-size: 0.75rem;
+    cursor: pointer;
+  }
+
+  .jh-copy:hover {
+    background: var(--cds-layer-hover-01);
+  }
+}
+
+@layer utilities {
+  .jh-visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}

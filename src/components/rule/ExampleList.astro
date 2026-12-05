@@ -16,6 +16,16 @@ const { items, lang } = Astro.props
       <div class="jh-example__text" lang={lang}>
         <RichText tag="blockquote" html={item} />
       </div>
+      <button
+        type="button"
+        class="jh-copy"
+        data-copy
+        data-pagefind-ignore
+        aria-label="複製範例"
+        hidden
+      >
+        複製
+      </button>
     </figure>
   ))
 }
