@@ -40,13 +40,22 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Generate static site
-        run: pnpm exec nuxt generate
+      - name: Type check
+        run: pnpm check
+
+      - name: Check formatting
+        run: pnpm format:check
+
+      - name: Build static site
+        run: pnpm build
+
+      - name: Verify build output
+        run: pnpm verify
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: .output/public
+          path: dist
 
   deploy:
     runs-on: ubuntu-latest
