@@ -1,15 +1,15 @@
-# AGENT.md — 法學期刊引註格式凡例：線上查閱
+# AGENTS.md — 法學期刊引註格式凡例：線上查閱
 
 > 長期有效的開發規範與架構決策，不記錄一次性任務。
 
 ## 總則
 
-2. 純靜態輸出（`output: 'static'`），不用 SSR adapter，也不用 UI framework island。
-3. 前端 JS 只做漸進增強：主題切換、行動版側欄、目錄 scroll-spy、複製按鈕、搜尋、舊網址轉址。關掉 JS 時內容必須完整可讀。
-4. 樣式集中在 `src/styles/carbon.css`，以 `@layer` 分區，元件內不寫 `<style>`。
-5. 只模仿 IBM Carbon 的設計語彙，不引入 Carbon 套件；class 前綴一律 `jh-`。
-6. 介面與內文用無襯線字體，引註範例用襯線字體（刻意偏離 Carbon）。
-7. 內部連結一律經 `withBase()`。
+1. 純靜態輸出（`output: 'static'`），不用 SSR adapter，也不用 UI framework island。
+2. 前端 JS 只做漸進增強：主題切換、行動版側欄、目錄 scroll-spy、複製按鈕、搜尋、舊網址轉址。關掉 JS 時內容必須完整可讀。
+3. 樣式集中在 `src/styles/carbon.css`，以 `@layer` 分區，元件內不寫 `<style>`。
+4. 只模仿 IBM Carbon 的設計語彙，不引入 Carbon 套件；class 前綴一律 `jh-`。
+5. 介面與內文用無襯線字體，引註範例用襯線字體（刻意偏離 Carbon）。
+6. 內部連結一律經 `withBase()`。
 
 ## 指令
 
@@ -33,5 +33,5 @@
 ## 資料維護
 
 - 新增欄位時要同步更新 `schema.ts`，否則建置失敗。
-- 內嵌 HTML 僅允許 `span`（class：`smallcaps`、`italic`、`underline`、`ja-text`；可加 `lang`）、`sup`、`a`。
+- 內嵌 HTML 僅允許 `span`（class：`smallcaps`、`italic`、`underline`、`ja-text`；可加 `lang`）、`sup`、`a`，以避免注入。
 - 日文文獻的全形／半形符號不可替換；修改後在瀏覽器檢視 `—`／`ー`／`一` 與 `・`。
