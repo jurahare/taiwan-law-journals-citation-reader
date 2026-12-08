@@ -575,14 +575,14 @@
           "code": "4.9",
           "name": "轉引著",
           "format": "{$sourceA}. 轉引自{$sourceB}.",
-          "example": "Weber, Die Dienst-und Leistungspflichten der Deutschen, 1943, S. 88. 轉引自Jakob, Sonderabgaben-Fremdkörper im Steuerstaat?, in: Kirchhof/Offerhaus/Schöberle (Hrsg.), Steuerrecht-Verfassungsrecht-Finanzpolitik: Festschrift für Franz Klein, 1994, S. 664."
+          "example": "Weber, Die Dienst-und Leistungspflichten der Deutschen, 1943, S. 88. <span lang=\"zh-Hant-TW\">轉引自</span>Jakob, Sonderabgaben-Fremdkörper im Steuerstaat?, in: Kirchhof/Offerhaus/Schöberle (Hrsg.), Steuerrecht-Verfassungsrecht-Finanzpolitik: Festschrift für Franz Klein, 1994, S. 664."
         },
         {
           "code": "4.10",
           "name": "網頁文獻",
           "description": "若無作者時，應改列網站名稱。",
           "format": "{$author} ({$year}), {$title}, in {$url} (最後瀏覽日：{$accessDate}).",
-          "example": "Bundesverfassungsgericht (2025), Meilensteine in der Geschichte des Bundesverfassungsgerichts, in https://www.bundesverfassungsgericht.de/DE/DasBundesverfassungsgericht/Geschichte/geschichte_node.html (最後瀏覽日：2025/06/22)."
+          "example": "Bundesverfassungsgericht (2025), Meilensteine in der Geschichte des Bundesverfassungsgerichts, in https://www.bundesverfassungsgericht.de/DE/DasBundesverfassungsgericht/Geschichte/geschichte_node.html (<span lang=\"zh-Hant-TW\">最後瀏覽日：</span>2025/06/22)."
         },
         {
           "code": "4.11",
@@ -878,7 +878,7 @@
           "name": "網路文獻",
           "description": "網路文獻仍以中文文獻 2.15 部分為主，僅「最後瀏覽日」使用中文字型。",
           "format": "（依中文文獻 2.15 之格式，僅「最後瀏覽日」使用中文字型）",
-          "example": "法務省法制審議会，民法（債権関係）部会第68回会議議事録，頁33（鹿野幹事發言），https://www.moj.go.jp/content/000113298.pdf（最後瀏覽日：2025/07/11）。"
+          "example": "法務省法制審議会，民法（債権関係）部会第68回会議議事録，<span lang=\"zh-Hant-TW\">頁33（鹿野幹事發言）</span>，https://www.moj.go.jp/content/000113298.pdf（<span lang=\"zh-Hant-TW\">最後瀏覽日：</span>2025/07/11）。"
         }
       ]
     },
@@ -1078,7 +1078,7 @@
           "format": "{$leadAuthor}（兩人以上則第二人以後皆省略）et a., {$bookTitle}, {$edition}éd., {$year}, {$page}.",
           "example": [
             "S. Berre et a., Environnement économique et managérial du notariat, 2014, 301.",
-            "著者不詳：Collectif, Code pénal 2016, 112e éd., 2015, Codes Dalloz."
+            "<span lang=\"zh-Hant-TW\">著者不詳：</span>Collectif, Code pénal 2016, 112e éd., 2015, Codes Dalloz."
           ]
         },
         {
