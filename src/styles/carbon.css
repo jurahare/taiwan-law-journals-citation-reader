@@ -110,6 +110,8 @@
 @layer base {
   html {
     -webkit-text-size-adjust: 100%;
+    /* Keeps focused and linked elements out from under the fixed header. */
+    scroll-padding-top: calc(var(--jh-header-height) + var(--cds-spacing-05));
   }
 
   body {
@@ -131,7 +133,6 @@
   h4 {
     font-weight: 400;
     line-height: 1.35;
-    scroll-margin-top: calc(var(--jh-header-height) + var(--cds-spacing-05));
   }
 
   h1 {
@@ -565,7 +566,6 @@
     display: flex;
     align-items: baseline;
     gap: var(--cds-spacing-04);
-    scroll-margin-top: calc(var(--jh-header-height) + var(--cds-spacing-05));
   }
 
   .jh-rule-item__body {
