@@ -86,9 +86,11 @@
       'IBM Plex Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
     --jh-font-sans-ja: 'IBM Plex Sans', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif;
     --jh-font-serif:
-      'IBM Plex Serif', 'Noto Serif TC', 'Source Han Serif TC', 'Songti TC', 'PMingLiU', serif;
+      'Tinos', 'Liberation Serif', 'Times New Roman', 'Noto Serif TC', 'Source Han Serif TC',
+      'Songti TC', 'PMingLiU', serif;
     --jh-font-serif-ja:
-      'IBM Plex Serif', 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+      'Tinos', 'Liberation Serif', 'Times New Roman', 'Noto Serif JP', 'Hiragino Mincho ProN',
+      'Yu Mincho', serif;
     --jh-font-mono: 'IBM Plex Mono', ui-monospace, monospace;
   }
 

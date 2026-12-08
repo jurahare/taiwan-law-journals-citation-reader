@@ -8,7 +8,7 @@
 2. 前端 JS 只做漸進增強：主題切換、行動版側欄、目錄 scroll-spy、搜尋、舊網址轉址。關掉 JS 時內容必須完整可讀。
 3. 樣式集中在 `src/styles/carbon.css`，以 `@layer` 分區，元件內不寫 `<style>`。
 4. 只模仿 IBM Carbon 的設計語彙，不引入 Carbon 套件；class 前綴一律 `jh-`。
-5. 介面與內文用無襯線字體，引註範例用襯線字體（刻意偏離 Carbon）。
+5. 介面與內文用無襯線字體，引註範例用襯線字體（刻意偏離 Carbon）；拉丁字母用 Tinos，從 Bunny Fonts 引入，字型檔不放進 repo。
 6. 內部連結一律經 `withBase()`。
 7. 引註範例僅供閱覽，不提供複製功能。
 
