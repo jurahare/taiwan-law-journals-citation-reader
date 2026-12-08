@@ -585,16 +585,12 @@
   }
 
   .jh-example {
-    display: flex;
-    align-items: flex-start;
     margin-block: var(--cds-spacing-03);
     border-left: 2px solid var(--cds-border-strong-01);
     background: var(--cds-layer-01);
   }
 
   .jh-example__text {
-    flex: 1;
-    min-width: 0;
     padding: var(--cds-spacing-04) var(--cds-spacing-05);
     font-family: var(--jh-font-serif);
   }
@@ -677,23 +673,6 @@
     align-self: flex-end;
     margin-top: auto;
     color: var(--cds-link-primary);
-  }
-}
-
-@layer components {
-  .jh-copy {
-    flex: none;
-    min-width: 4rem;
-    min-height: 2rem;
-    border: 0;
-    background: transparent;
-    color: var(--cds-link-primary);
-    font-size: 0.75rem;
-    cursor: pointer;
-  }
-
-  .jh-copy:hover {
-    background: var(--cds-layer-hover-01);
   }
 }
 
