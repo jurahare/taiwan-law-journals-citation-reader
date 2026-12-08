@@ -389,7 +389,9 @@
         {
           "code": "3.4",
           "name": "專書論文",
-          "description": "編者有2位以上時，請用eds.。作（編）者有2位以上時，作（編）者表示方式同書籍之引註方式。",
+          "description": [
+            "作者姓名, 文章篇名[斜體], in[斜體] 卷數[如果適用] 書名[小型大寫字] 起始頁, 引用頁 (編者姓名 ed., 出版年)","編者有2位以上時，請用eds.","作（編）者有2位以上時，作（編）者表示方式同書籍之引註方式。"
+          ],
           "format": "{$author}, <span class=\"italic\">{$articleTitle}</span>, <span class=\"italic\">in</span> {$volume} <span class=\"smallcaps\">{$bookTitle}</span> {$startPage}, {$pinpointPage} ({$editor} ed., {$year}).",
           "example": [
             "Robin L. West, <span class=\"italic\">Law</span><span class=\"italic\">’s Sentiments</span><span class=\"italic\">, in</span> <span class=\"smallcaps\">Research Handbook on Law and Emotion</span> 44, 57 (Susan A. Bandes, Jody Lyneé Madeira, Kathryn D. Temple &amp; Emily Kidd White eds., 2021).",
@@ -399,7 +401,9 @@
         {
           "code": "3.5",
           "name": "期刊論文",
-          "description": "作者有2位以上時，作者表示方式同書籍之引註方式，但無須小型大寫字。期刊名稱必須縮寫並使用小型大寫字。",
+          "description": [
+            "作者姓名, 文章名[斜體], 期刊卷數 期刊名稱[必須縮寫、小型大寫字] 起始頁, 引用頁 (出版年).","作者有2位以上時，作者表示方式同書籍之引註方式，但無須小型大寫字。"
+          ],
           "format": "{$author}, <span class=\"italic\">{$articleTitle}</span>, {$volume} <span class=\"smallcaps\">{$journalAbbrev}</span> {$startPage}, {$pinpointPage} ({$year}).",
           "example": [
             "Charles A. Reich, <span class=\"italic\">The New Property</span>, 73 <span class=\"smallcaps\">Yale L.J.</span> 733, 737-38 (1964).",
@@ -409,61 +413,56 @@
         {
           "code": "3.6",
           "name": "前註",
-          "description": "作者姓字體和該註首次出現時作者名稱字體相同：例如引用書籍時作者姓名即用小型大寫字，期刊論文作者姓名則為一般體。",
+          "description": ["作者姓, <span class=\"italic\">supra</span>[斜體] note 註腳編號, at 引用頁.","作者姓字體和該註首次出現時作者名稱字體相同：例如引用書籍時作者姓名即用小型大寫字，期刊論文作者姓名則為一般體。"],
           "format": "{$authorSurname}, <span class=\"italic\">supra</span> note {$noteNumber}, at {$pinpointPage}.",
           "example": "Vogel, <span class=\"italic\">supra</span> note 10, at 1020, 1040-43, 1050."
         },
         {
           "code": "3.7",
           "name": "報紙",
-          "description": "日期格式為YYYY/MM/DD。",
+          "description": "作者姓名, 文章名[斜體], 報紙名[小型大寫字] , YYYY/MM/DD, 發布版面.",
           "format": "{$author}, <span class=\"italic\">{$articleTitle}</span>, <span class=\"smallcaps\">{$newspaper}</span>, {$date}, at {$page}.",
-          "example": "Ari L. Goldman, <span class=\"italic\">“O</span><span class=\"italic\">’Connor Warns Politicians Risk Excommunication over Abortion</span><span class=\"italic\">”</span>, <span class=\"smallcaps\">The New York Times</span>, 1990/06/15, at A1."
+          "example": "Ari L. Goldman, <span class=\"italic\">O’Connor Warns Politicians Risk Excommunication over Abortion</span>, <span class=\"smallcaps\">The New York Times</span>, 1990/06/15, at A1."
         },
         {
           "code": "3.8",
           "name": "翻譯書",
+          "description": "作者姓名[小型大寫字] , 書名[小型大寫字]  引用頁數 (編者姓名 ed.,[如適用] 譯者姓名 trans., 版次[如適用] 譯本出版年份) (原本出版年份).",
           "format": "<span class=\"smallcaps\">{$author}</span>, <span class=\"smallcaps\">{$title}</span> {$page} ({$editor} ed., {$translator} trans., {$edition} {$translationYear}) ({$originalYear}).",
           "example": [
-            "Michel Foucault, Discipline and Punish 30-31 (Alan Sheridan trans., 2nd ed. 1995) (1975).",
-            "Karl Marx &amp; Frederich Engels, The Communist Manifesto (Joseph Katz ed., Samuel Moore trans., 1964) (1848)."
+            "<span class=\"smallcaps\">Michel Foucault</span>, <span class=\"smallcaps\">Discipline and Punish</span> 30-31 (Alan Sheridan trans., 2nd ed. 1995) (1975).",
+            "<span class=\"smallcaps\">Karl Marx</span> &amp; <span class=\"smallcaps\">Frederich Engels</span>, <span class=\"smallcaps\">The Communist Manifesto</span> (Joseph Katz ed., Samuel Moore trans., 1964) (1848)."
           ]
         },
         {
           "code": "3.9",
           "name": "即將出版之論文",
+          "description": "作者, 文章名[斜體], 期刊卷數[如適用] 期刊名稱[必須縮寫、小型大寫字]  (forthcoming).",
           "format": "{$author}, <span class=\"italic\">{$articleTitle}</span>, {$volume} <span class=\"smallcaps\">{$journalAbbrev}</span> (forthcoming).",
-          "example": "Thomas W. Merrill &amp; Henry E. Smith, <span class=\"italic\">Making</span> <span class=\"italic\">Coasean</span> <span class=\"italic\">Property More</span> <span class=\"italic\">Coasean</span>, J.L. &amp; Econ. (forthcoming)."
+          "example": "Thomas W. Merrill &amp; Henry E. Smith, <span class=\"italic\">Making</span> <span class=\"italic\">Coasean</span> <span class=\"italic\">Property More</span> <span class=\"italic\">Coasean</span>, <span class=\"smallcaps\">J.L. &amp; Econ</span>. (forthcoming)."
         },
         {
           "code": "3.10",
           "name": "網路文獻",
-          "description": "該網站本身會持續更新資訊，則放上last visited，該引用文獻本身有發表時間則不須。\n如文獻屬於working paper，則無須列出working paper系列名稱及編號。",
-          "rule": [
+          "format": "{$author} [如適用], <span class=\"italic\">{$articleTitle}</span> [如適用], <span class=\"smallcaps\">{$siteName}</span> ({$date} [如適用]), {$url} (last visited {$accessDate} [如適用]).",
+          "description": [
+            "該網站本身會持續更新資訊，則放上last visited，該引用文獻本身有發表時間則不須。",
+            "作者[如適用],文章名[斜體] [如適用], 網站名[小型大寫字] (日期[如適用]), 網址 (last visited YYYY/MM/DD [如適用]).",
+            "如文獻屬於working paper，則無須列出working paper系列名稱及編號。"
+          ],
+          "multipleTypeExample": [
             {
-              "code": "3.10.1",
-              "name": "一般網路文獻",
-              "description": [
-                "該網站本身會持續更新資訊，則放上last visited，該引用文獻本身有發表時間則不須。",
-                "如文獻屬於working paper，則無須列出working paper系列名稱及編號。"
-              ],
-              "format": "{$author} [如適用], <span class=\"italic\">{$articleTitle}</span> [如適用], <span class=\"smallcaps\">{$siteName}</span> ({$date} [如適用]), {$url} (last visited {$accessDate} [如適用]).",
+              "type": "一般網路文獻",
               "example": [
-                "<span class=\"italic\">Our Stories</span>, We Can’t Consent To This, https://wecantconsenttothis.uk/our-stories (last visited 2025/04/17).",
-                "Daniel Davies, <span class=\"italic\">Supreme Court gender ruling 'significant for services'</span>, BBC News (2025/04/29), https://www.bbc.com/news/articles/czrvjg3k07ro.",
-                "<span class=\"italic\">Statement on President Trump</span><span class=\"italic\">’s Executive Order to Return Power Over Education to States and Local Communities</span>, U.S. Department of Education (2025/03/20), https://www.ed.gov/about/news/press-release/statement-president-trumps-executive-order-return-power-over-education-states-and-local-communities.",
-                "Linda Greenhouse, <span class=\"italic\">The New Anti-Abortion Argument Takes Us Back to the 19th Century</span>, The New York Times (2024/11/18), https://www.nytimes.com/2024/11/18/opinion/abortion-medication-courts.html.",
-                "Scott Shapiro (@scottjshapiro), X (2023/10/05, 8:48 PM), https://x.com/scottjshapiro/status/1709913561693114481."
+                "<span class=\"italic\">Our Stories</span>, <span class=\"smallcaps\">We Can’t Consent To This</span>, https://wecantconsenttothis.uk/our-stories (last visited 2025/04/17).",
+                "Daniel Davies, <span class=\"italic\">Supreme Court gender ruling 'significant for services'</span>, <span class=\"smallcaps\">BBC News</span> (2025/04/29), https://www.bbc.com/news/articles/czrvjg3k07ro.",
+                "<span class=\"italic\">Statement on President Trump</span><span class=\"italic\">’s Executive Order to Return Power Over Education to States and Local Communities</span>, <span class=\"smallcaps\">U.S. Department of Education</span> (2025/03/20), https://www.ed.gov/about/news/press-release/statement-president-trumps-executive-order-return-power-over-education-states-and-local-communities.",
+                "Linda Greenhouse, <span class=\"italic\">The New Anti-Abortion Argument Takes Us Back to the 19th Century</span>, <span class=\"smallcaps\">The New York Times</span> (2024/11/18), https://www.nytimes.com/2024/11/18/opinion/abortion-medication-courts.html.",
+                "Scott Shapiro (@scottjshapiro), <span class=\"smallcaps\">X</span> (2023/10/05, 8:48 PM), https://x.com/scottjshapiro/status/1709913561693114481."
               ]
             },
             {
-              "code": "3.10.2",
-              "name": "working paper範例",
-              "description": [
-                "該網站本身會持續更新資訊，則放上last visited，該引用文獻本身有發表時間則不須。",
-                "如文獻屬於working paper，則無須列出working paper系列名稱及編號。"
-              ],
-              "format": "{$author}, <span class=\"italic\">{$title}</span> {$page}, {$repository} ({$date}), {$url}.",
+              "type": "working paper範例",
               "example": "Jens Frankenreiter, Talia B. Gillis &amp; Eric L. Talley, <span class=\"italic\">Sex &amp; Startups</span> 25–29, SSRN (2025/06/18), https://ssrn.com/abstract=4730878."
             }
           ]
