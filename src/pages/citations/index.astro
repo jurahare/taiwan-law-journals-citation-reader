@@ -27,14 +27,14 @@ const redirect = `(function () {
     <h1>頁面已移動</h1>
     <p>引註格式已依章節分頁：</p>
     <ul>
-      <li><a href={withBase()}>首頁</a></li>
-      {
-        chapters.map(({ meta, title }) => (
-          <li>
-            <a href={withBase(`${meta.slug}/`)}>{title}</a>
-          </li>
-        ))
-      }
+      <li>
+        <a href={withBase()}>首頁</a>
+      </li>
+      {chapters.map(({ meta, title }) => (
+        <li>
+          <a href={withBase(`${meta.slug}/`)}>{title}</a>
+        </li>
+      ))}
     </ul>
   </body>
 </html>

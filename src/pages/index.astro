@@ -16,37 +16,41 @@ const source = citationStyle.sourceDataIntroduction
         {source.project}：{source.name}（最後修訂日期：{source.lastUpdated}）〉，讓使用者不需要查閱
         PDF，可以方便地在各種載具上瀏覽網頁。
       </p>
-      <p>資料涵蓋通則及中文、英文、德文、日文及法文等五種語言引註格式，但原文件的致謝部分未包含在內。</p>
+      <p>
+        資料涵蓋通則及中文、英文、德文、日文及法文等五種語言引註格式，但原文件的致謝部分未包含在內。
+      </p>
       <InlineNotification kind="info" title="非官方聲明">
         本網站由個人將公告文件整理為結構化資料，不是官方提供的查詢介面，僅供參考。如有疑義，請以官方公告文件為準。
       </InlineNotification>
 
       <h2>瀏覽引註格式</h2>
       <ul class="jh-tiles">
-        {
-          chapters.map(({ meta, title }) => (
-            <li>
-              <a class="jh-tile" href={withBase(`${meta.slug}/`)}>
-                <span class="jh-tile__title">{title}</span>
-                <span class="jh-tile__meta">{meta.proofread ? '已人工校對' : '未經人工校對'}</span>
-                <span class="jh-tile__arrow" aria-hidden="true">
-                  →
-                </span>
-              </a>
-            </li>
-          ))
-        }
+        {chapters.map(({ meta, title }) => (
+          <li>
+            <a class="jh-tile" href={withBase(`${meta.slug}/`)}>
+              <span class="jh-tile__title">{title}</span>
+              <span class="jh-tile__meta">{meta.proofread ? '已人工校對' : '未經人工校對'}</span>
+              <span class="jh-tile__arrow" aria-hidden="true">
+                →
+              </span>
+            </a>
+          </li>
+        ))}
       </ul>
 
       <h2>資料來源</h2>
       <p>
         {source.sourceDescription}
-        <a href={source.sourceURI} target="_blank" rel="noopener">查看官方公告文件</a>
+        <a href={source.sourceURI} target="_blank" rel="noopener">
+          查看官方公告文件
+        </a>
       </p>
 
       <h2>與官方文件的差異</h2>
       <ul>
-        {citationStyle.schema.differences.map((item) => <li>{item}</li>)}
+        {citationStyle.schema.differences.map((item) => (
+          <li>{item}</li>
+        ))}
       </ul>
     </main>
   </div>

@@ -45,19 +45,19 @@ const favicon = 'https://dev.jurahare.org/favicon'
     <link rel="icon" type="image/png" sizes="32x32" href={`${favicon}/favicon-32x32.png`} />
     <link rel="icon" type="image/png" sizes="16x16" href={`${favicon}/favicon-16x16.png`} />
     <link rel="manifest" href={`${favicon}/site.webmanifest`} />
-    {
-      import.meta.env.PROD && (
-        <script
-          is:inline
-          defer
-          src="https://cloud.umami.is/script.js"
-          data-website-id="8da67bd3-77dc-4c05-9f81-a055d5ff6b87"
-        />
-      )
-    }
+    {import.meta.env.PROD && (
+      <script
+        is:inline
+        defer
+        src="https://cloud.umami.is/script.js"
+        data-website-id="8da67bd3-77dc-4c05-9f81-a055d5ff6b87"
+      />
+    )}
   </head>
   <body>
-    <a class="jh-skip" href="#main">跳到主要內容</a>
+    <a class="jh-skip" href="#main">
+      跳到主要內容
+    </a>
     <Header />
     <Search />
     <div class="jh-shell">

@@ -9,14 +9,12 @@ const { entries } = Astro.props
 ---
 
 <ul class="jh-toc__list">
-  {
-    entries.map((entry) => (
-      <li>
-        <a class="jh-toc__link" href={`#${entry.id}`}>
-          {entry.code} {entry.name}
-        </a>
-        {entry.children.length > 0 && <Astro.self entries={entry.children} />}
-      </li>
-    ))
-  }
+  {entries.map((entry) => (
+    <li>
+      <a class="jh-toc__link" href={`#${entry.id}`}>
+        {entry.code} {entry.name}
+      </a>
+      {entry.children.length > 0 && <Astro.self entries={entry.children} />}
+    </li>
+  ))}
 </ul>

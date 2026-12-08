@@ -8,5 +8,7 @@ const { kind, title } = Astro.props
 ---
 
 <div class={`jh-notification jh-notification--${kind}`} role="note">
-  <p><strong class="jh-notification__title">{title}</strong> <slot /></p>
+  <p>
+    <strong class="jh-notification__title">{title}</strong> <slot />
+  </p>
 </div>

@@ -15,30 +15,26 @@ const id = `${anchorId(rule.code)}-example`
 ---
 
 {plain && <ExampleList items={plain} lang={lang} />}
-{
-  grouped.map(([label, items], index) => (
-    <div role="group" aria-labelledby={`${id}-${index}`}>
-      <p class="jh-example-label" id={`${id}-${index}`}>
-        {label}
-      </p>
-      <ExampleList items={items} lang={lang} />
-    </div>
-  ))
-}
-{
-  multipleTypeExample && (
-    <div role="group" aria-labelledby={`${id}-types`}>
-      <p class="jh-example-heading" id={`${id}-types`}>
-        範例
-      </p>
-      {multipleTypeExample.map((group, index) => (
-        <div role="group" aria-labelledby={`${id}-type-${index}`}>
-          <p class="jh-example-label" id={`${id}-type-${index}`}>
-            {group.type}
-          </p>
-          <ExampleList items={group.example} lang={lang} />
-        </div>
-      ))}
-    </div>
-  )
-}
+{grouped.map(([label, items], index) => (
+  <div role="group" aria-labelledby={`${id}-${index}`}>
+    <p class="jh-example-label" id={`${id}-${index}`}>
+      {label}
+    </p>
+    <ExampleList items={items} lang={lang} />
+  </div>
+))}
+{multipleTypeExample && (
+  <div role="group" aria-labelledby={`${id}-types`}>
+    <p class="jh-example-heading" id={`${id}-types`}>
+      範例
+    </p>
+    {multipleTypeExample.map((group, index) => (
+      <div role="group" aria-labelledby={`${id}-type-${index}`}>
+        <p class="jh-example-label" id={`${id}-type-${index}`}>
+          {group.type}
+        </p>
+        <ExampleList items={group.example} lang={lang} />
+      </div>
+    ))}
+  </div>
+)}

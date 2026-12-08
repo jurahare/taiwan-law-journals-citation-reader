@@ -16,15 +16,31 @@ const Heading = `h${level}` as 'h2' | 'h3' | 'h4'
 // Description text of foreign-language chapters is mostly Chinese, so only examples get `lang`.
 ---
 
-{
-  rule.name ? (
-    <section class="jh-rule" aria-labelledby={id}>
-      <Heading class="jh-rule__heading" id={id}>
-        <span class="jh-code">{rule.code}</span> {rule.name}
-        <a class="jh-anchor" href={`#${id}`} aria-label={`${rule.code} 的連結`} data-pagefind-ignore>
-          #
-        </a>
-      </Heading>
+{rule.name ? (
+  <section class="jh-rule" aria-labelledby={id}>
+    <Heading class="jh-rule__heading" id={id}>
+      <span class="jh-code">{rule.code}</span> {rule.name}
+      <a class="jh-anchor" href={`#${id}`} aria-label={`${rule.code} 的連結`} data-pagefind-ignore>
+        #
+      </a>
+    </Heading>
+    {asArray(rule.description).map((line) => (
+      <RichText html={line} />
+    ))}
+    <RuleExamples rule={rule} lang={lang} />
+    {rule.webNote && (
+      <InlineNotification kind="info" title="本站註">
+        {rule.webNote}
+      </InlineNotification>
+    )}
+    {rule.rule?.map((child) => (
+      <Astro.self rule={child} lang={lang} />
+    ))}
+  </section>
+) : (
+  <div class="jh-rule-item" id={id}>
+    <span class="jh-code">{rule.code}</span>
+    <div class="jh-rule-item__body">
       {asArray(rule.description).map((line) => (
         <RichText html={line} />
       ))}
@@ -37,24 +53,6 @@ const Heading = `h${level}` as 'h2' | 'h3' | 'h4'
       {rule.rule?.map((child) => (
         <Astro.self rule={child} lang={lang} />
       ))}
-    </section>
-  ) : (
-    <div class="jh-rule-item" id={id}>
-      <span class="jh-code">{rule.code}</span>
-      <div class="jh-rule-item__body">
-        {asArray(rule.description).map((line) => (
-          <RichText html={line} />
-        ))}
-        <RuleExamples rule={rule} lang={lang} />
-        {rule.webNote && (
-          <InlineNotification kind="info" title="本站註">
-            {rule.webNote}
-          </InlineNotification>
-        )}
-        {rule.rule?.map((child) => (
-          <Astro.self rule={child} lang={lang} />
-        ))}
-      </div>
     </div>
-  )
-}
+  </div>
+)}

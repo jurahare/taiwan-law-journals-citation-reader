@@ -10,7 +10,9 @@ const { current } = Astro.props
 
 <nav class="jh-breadcrumb" aria-label="麵包屑" data-pagefind-ignore>
   <ol class="jh-breadcrumb__list">
-    <li><a href={withBase()}>凡例</a></li>
+    <li>
+      <a href={withBase()}>凡例</a>
+    </li>
     <li aria-current="page">{current}</li>
   </ol>
 </nav>

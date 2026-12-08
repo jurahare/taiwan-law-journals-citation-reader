@@ -23,25 +23,21 @@ const toc = tocOf(chapter.node)
     <main class="jh-main" id="main" tabindex="-1">
       <Breadcrumb current={chapter.title} />
       <slot name="title" />
-      {
-        toc.length > 0 && (
-          <details class="jh-toc-inline">
-            <summary>本頁目錄</summary>
-            <TocList entries={toc} />
-          </details>
-        )
-      }
+      {toc.length > 0 && (
+        <details class="jh-toc-inline">
+          <summary>本頁目錄</summary>
+          <TocList entries={toc} />
+        </details>
+      )}
       <slot />
       <PrevNext slug={chapter.meta.slug} />
     </main>
-    {
-      toc.length > 0 && (
-        <nav class="jh-toc" aria-label="本頁目錄" data-toc>
-          <p class="jh-toc__title">本頁目錄</p>
-          <TocList entries={toc} />
-        </nav>
-      )
-    }
+    {toc.length > 0 && (
+      <nav class="jh-toc" aria-label="本頁目錄" data-toc>
+        <p class="jh-toc__title">本頁目錄</p>
+        <TocList entries={toc} />
+      </nav>
+    )}
   </div>
   <script>
     import '../scripts/toc-spy'

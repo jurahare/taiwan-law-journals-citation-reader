@@ -11,19 +11,17 @@ const { current } = Astro.props
 
 <nav class="jh-sidenav" id="sidenav" aria-label="凡例章節">
   <ul class="jh-sidenav__list">
-    {
-      chapters.map(({ meta, title }) => (
-        <li>
-          <a
-            class="jh-sidenav__link"
-            href={withBase(`${meta.slug}/`)}
-            aria-current={current === meta.slug ? 'page' : undefined}
-          >
-            {title}
-          </a>
-        </li>
-      ))
-    }
+    {chapters.map(({ meta, title }) => (
+      <li>
+        <a
+          class="jh-sidenav__link"
+          href={withBase(`${meta.slug}/`)}
+          aria-current={current === meta.slug ? 'page' : undefined}
+        >
+          {title}
+        </a>
+      </li>
+    ))}
   </ul>
   <ul class="jh-sidenav__list jh-sidenav__list--secondary">
     <li>
@@ -35,6 +33,10 @@ const { current } = Astro.props
         關於本站
       </a>
     </li>
-    <li><a class="jh-sidenav__link" href="https://dev.jurahare.org/">JuraHare</a></li>
+    <li>
+      <a class="jh-sidenav__link" href="https://dev.jurahare.org/">
+        JuraHare
+      </a>
+    </li>
   </ul>
 </nav>

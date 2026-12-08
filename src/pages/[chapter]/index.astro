@@ -23,17 +23,23 @@ const { node, meta } = chapter
     {node.name}
   </h1>
   <div data-pagefind-body>
-    {
-      !meta.proofread && (
-        <div data-pagefind-ignore>
-          <InlineNotification kind="warning" title="校對狀態提醒">
-            本章由程式自 PDF 擷取，未經人工校對，請以官方公告文件為準。
-          </InlineNotification>
-        </div>
-      )
-    }
-    {asArray(node.description).map((line) => <RichText html={line} />)}
-    {node.webNote && <InlineNotification kind="info" title="本站註">{node.webNote}</InlineNotification>}
-    {node.rule?.map((rule) => <Rule rule={rule} lang={meta.lang} />)}
+    {!meta.proofread && (
+      <div data-pagefind-ignore>
+        <InlineNotification kind="warning" title="校對狀態提醒">
+          本章由程式自 PDF 擷取，未經人工校對，請以官方公告文件為準。
+        </InlineNotification>
+      </div>
+    )}
+    {asArray(node.description).map((line) => (
+      <RichText html={line} />
+    ))}
+    {node.webNote && (
+      <InlineNotification kind="info" title="本站註">
+        {node.webNote}
+      </InlineNotification>
+    )}
+    {node.rule?.map((rule) => (
+      <Rule rule={rule} lang={meta.lang} />
+    ))}
   </div>
 </ChapterLayout>
