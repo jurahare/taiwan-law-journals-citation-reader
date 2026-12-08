@@ -53,4 +53,4 @@ src/
 scripts/verify-build.ts       # 建置後檢查
 ```
 
-架構規範見 [AGENT.md](AGENT.md)。
+生成式 AI 請閱讀 [AGENTS.md](AGENTS.md)。
