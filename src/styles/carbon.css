@@ -496,6 +496,11 @@
     background: var(--cds-layer-hover-01);
   }
 
+  /* Helper text drops below 4.5:1 on the hover background. */
+  .jh-prevnext__link:hover .jh-prevnext__label {
+    color: var(--cds-text-secondary);
+  }
+
   .jh-prevnext__link--next {
     grid-column: 2;
     text-align: right;
@@ -662,6 +667,10 @@
   .jh-tile__meta {
     color: var(--cds-text-helper);
     font-size: 0.75rem;
+  }
+
+  .jh-tile:hover .jh-tile__meta {
+    color: var(--cds-text-secondary);
   }
 
   .jh-tile__arrow {
