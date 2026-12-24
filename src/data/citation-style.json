@@ -662,7 +662,8 @@
           "rule": [
             {
               "code": "5.1.1",
-              "description": "引註記載資訊的項目、順序、書刊名稱略語等，本小組建議參照現行政大法學評論論文註解範式，以及<span class=\"ja-text\" lang=\"ja\">法律編集者懇話会編『法律文献等の出典の表示方法』(2014)</span>。"
+              "description": "引註記載資訊的項目、順序、書刊名稱略語等，本小組建議參照現行政大法學評論論文註解範式，以及<span class=\"ja-text\" lang=\"ja\">法律編集者懇話会編『法律文献等の出典の表示方法』(2014)</span>。",
+              "webNote": "這一說明令人疑惑，《政大法學評論》在本凡例制定後，就配合更改了註解範式。如要參照「現行」註解範式，豈不就是要參照本凡例本身？"
             },
             {
               "code": "5.1.2",
@@ -690,7 +691,7 @@
                 },
                 {
                   "code": "5.1.2.6",
-                  "description": "括號：若括號內有全形字時使用全形；若無（例如僅有數字、羅馬字母時）使用半形，與『出典』採用全形括號不同。"
+                  "description": "括號：若括號內有全形字時使用全形；若無（例如僅有數字、羅馬字母時）使用半形，與<span class=\"ja-text\" lang=\"ja\">『出典』</span>採用全形括號不同。"
                 },
                 {
                   "code": "5.1.2.7",
@@ -698,11 +699,11 @@
                 },
                 {
                   "code": "5.1.2.8",
-                  "description": "保留「巻」、「号」，不記載「第」。同時有「巻」、「号」與連續編號的期刊，僅記載「巻」、「号」。"
+                  "description": "保留「<span class=\"ja-text\" lang=\"ja\">巻</span>」、「<span class=\"ja-text\" lang=\"ja\">号</span>」，不記載「<span class=\"ja-text\" lang=\"ja\">第</span>」。同時有「<span class=\"ja-text\" lang=\"ja\">巻</span>」、「<span class=\"ja-text\" lang=\"ja\">号</span>」與連續編號的期刊，僅記載「<span class=\"ja-text\" lang=\"ja\">巻</span>」、「<span class=\"ja-text\" lang=\"ja\">号</span>」。"
                 },
                 {
                   "code": "5.1.2.9",
-                  "description": "使用中黑點（<span class=\"ja-text\" lang=\"ja\">．</span>）取代=（多位作者、「国家73巻7=8号1頁」應作「国家73巻7・8号1頁」）。"
+                  "description": "使用中黑點（<span class=\"ja-text\" lang=\"ja\">．</span>）取代<span class=\"ja-text\" lang=\"ja\">=</span>（多位作者、「<span class=\"ja-text\" lang=\"ja\">国家73巻7=8号1頁</span>」應作「<span class=\"ja-text\" lang=\"ja\">国家73巻7・8号1頁</span>」）。"
                 },
                 {
                   "code": "5.1.2.10",
@@ -714,7 +715,7 @@
                 },
                 {
                   "code": "5.1.2.12",
-                  "description": "在正文第一次提及時寫出法令全名；推薦使用『出典』收錄的略語。"
+                  "description": "在正文第一次提及時寫出法令全名；推薦使用<span class=\"ja-text\" lang=\"ja\">『出典』</span>收錄的略語。"
                 }
               ]
             }
@@ -723,22 +724,17 @@
         {
           "code": "5.2",
           "name": "法條",
-          "description": "限於在註釋中引用時。參照『出典』15頁以下之法律、條約等名稱略語，條項款目次均使用半形數字，省略「第」。",
+          "description": "限於在註釋中引用時。參照<span class=\"ja-text\" lang=\"ja\">『出典』15頁</span>以下之法律、條約等名稱略語，條項款目次均使用半形數字，省略「<span class=\"ja-text\" lang=\"ja\">第</span>」。",
           "format": "{$lawAbbrev}{$article}条{$item}号。",
           "example": "著作43条2号。"
         },
         {
           "code": "5.3",
           "name": "判決",
-          "description": "限於在註釋中引用時。參照『出典』14頁以下的年月日格式。判決請一律提供出處。除常用彙編以外，出處為網站或資料庫時，請參考下列範例，不按一般網路文獻格式引用。",
-          "rule": [
+          "description": "限於在註釋中引用時。參照<span class=\"ja-text\" lang=\"ja\">『出典』14頁</span>以下的年月日格式。判決請一律提供出處。除常用彙編以外，出處為網站或資料庫時，請參考下列範例，不按一般網路文獻格式引用。",
+          "multipleTypeExample":[
             {
-              "code": "5.3.1",
-              "name": "一般（裁判彙編）",
-              "description": [
-                "限於在註釋中引用時。參照『出典』14頁以下的年月日格式。判決請一律提供出處。除常用彙編以外，出處為網站或資料庫時，請參考下列範例，不按一般網路文獻格式引用。"
-              ],
-              "format": "{$court}{$decisionType}{$japaneseEra}{$year}年{$month}月{$day}日{$reporter}{$volume}巻{$issue}号{$page}頁。",
+              "type": "一般",
               "example": [
                 "最大判平成22年1月20日民集64巻1号1頁。",
                 "福岡高宮崎支判平成22年1月29日金判1349号49頁。",
@@ -746,23 +742,11 @@
               ]
             },
             {
-              "code": "5.3.2",
-              "name": "網站或資料庫（LEX/DB、TKC）",
-              "description": [
-                "限於在註釋中引用時。參照『出典』14頁以下的年月日格式。判決請一律提供出處。除常用彙編以外，出處為網站或資料庫時，請參考下列範例，不按一般網路文獻格式引用。",
-                "格式中LEX/DB與號碼之間空半形1格。"
-              ],
-              "format": "{$court}{$decisionType}{$japaneseEra}{$year}年{$month}月{$day}日LEX/DB {$number}。",
+              "type": "網站或資料庫（LEX/DB、TKC），格式中LEX/DB與號碼之間空半形1格",
               "example": "東京地判令和4年8月30日LEX/DB 25593703。"
             },
             {
-              "code": "5.3.3",
-              "name": "網站或資料庫（最高裁HP）",
-              "description": [
-                "限於在註釋中引用時。參照『出典』14頁以下的年月日格式。判決請一律提供出處。除常用彙編以外，出處為網站或資料庫時，請參考下列範例，不按一般網路文獻格式引用。",
-                "請於文章中註明可得特定之相關資訊。"
-              ],
-              "format": "{$court}{$decisionType}{$japaneseEra}{$year}年{$month}月{$day}日最高裁HP。",
+              "type": "網站或資料庫（最高裁HP），請於文章中註明可得特定之相關資訊",
               "example": "東京高判平成14年4月11日最高裁HP。"
             }
           ]
@@ -770,31 +754,32 @@
         {
           "code": "5.4",
           "name": "專書",
-          "rule": [
+          "description": "作者姓名『書名』<span class=\"ja-text\" lang=\"ja\">N 頁（N版，発行年YYYY）</span>或<span class=\"ja-text\" lang=\"ja\">(発行年 YYYY)</span>。",
+          "multipleTypeExample": [
             {
-              "code": "5.4.1",
-              "name": "獨著",
-              "format": "{$author}『{$bookTitle}』{$page}頁（{$edition}版，発行年{$year}）。",
+              "type": "獨著",
               "example": "塩野宏『行政法（１）行政法総論』121頁（5版，2009）。"
             },
             {
-              "code": "5.4.2",
-              "name": "合著",
-              "format": "{$authorA}・{$authorB}『{$bookTitle}』{$page}頁({$year})。",
+              "type": "合著",
               "example": "小野昌延・松村信夫『新・不正競争防止法概説』91頁(2011)。"
             }
-          ]
+         ]
         },
         {
           "code": "5.5",
           "name": "翻譯",
+          "description": "作者姓名著（譯者姓名<span class=\"ja-text\" lang=\"ja\">訳</span>）『書名』<span class=\"ja-text\" lang=\"ja\">N頁（N版，発行年YYYY）</span>或(発行年YYYY)</span>。",
           "format": "{$author}著（{$translator}訳）『{$bookTitle}』{$page}頁（{$edition}版，発行年{$year}）。",
           "example": "オッコー・ベーレンツ著（河上正二訳）『歴史の中の民法—ローマ法との対話』73頁(2001)。"
         },
         {
           "code": "5.6",
           "name": "期刊論文",
-          "description": "引用全篇時需載明起迄頁，不使用以下。若已另行結集成書，應選擇其中一個版本引用。",
+          "description": [
+            "作者姓名「篇名」刊名N巻（若有）N号N頁(発行年YYYY)。",
+            "引用全篇時需載明起迄頁，不使用以下。若已另行結集成書，應選擇其中一個版本引用。"
+          ],
           "format": "{$author}「{$articleTitle}」{$journal}{$volume}巻（若有）{$issue}号{$page}頁(発行年{$year})。",
           "example": [
             "山口厚｢刑法典—過去・現在とその課題｣ジュリスト1348号2-7頁(2008)。",
@@ -804,40 +789,27 @@
         {
           "code": "5.7",
           "name": "專書論文",
-          "description": "一般格式如下，但下列特殊類型請參照範例。",
-          "rule": [
+          "description": [
+            "一般：作者姓名「篇名」編（著）者名『書名』N頁(発行年YYYY)。","但下列特殊類型請參照範例。"
+          ],
+          "multipleTypeExample": [
             {
-              "code": "5.7.1",
-              "name": "一般",
-              "description": ["一般格式如下，但下列特殊類型請參照範例。"],
-              "format": "{$author}「{$articleTitle}」{$editor}編『{$bookTitle}』{$page}頁(発行年{$year})。",
+              "type": "一般",
               "example": "岡部喜代子｢共同相続財産の占有をめぐる諸問題｣野田愛子ほか編『新家族法実務大系〔３〕相続〔１〕相続・遺産分割』137頁(2008)。"
             },
             {
-              "code": "5.7.2",
-              "name": "講座（參照期刊論文）",
-              "description": [
-                "一般格式如下，但下列特殊類型請參照範例。",
-                "代表編者與單篇作者為同一人時，仍分別記載。"
-              ],
-              "format": "{$author}「{$articleTitle}」{$seriesEditor}編『{$seriesTitle}』{$page}頁({$year})。",
+              "type": "講座（參照期刊論文。代表編者與單篇作者為同一人時，仍分別記載）",
               "example": [
                 "土井真一「日本国憲法と国民の司法参加—法の支配の担い手に関する覚書」土井真一編『岩波講座憲法４変容：する統治システム』235頁(2007)。",
                 "梶村太市「和解・調停と要件事実」伊藤滋夫ほか編『民事要件事実講座（２）—総論（２）』210頁(2005)。"
               ]
             },
             {
-              "code": "5.7.3",
-              "name": "註釋書（參照獨著）",
-              "description": ["一般格式如下，但下列特殊類型請參照範例。"],
-              "format": "{$editor}編『{$commentaryTitle}』{$page}頁〔{$author}執筆〕({$year})。",
+              "type": "註釋書（參照獨著）",
               "example": "江頭憲治郎編『会社法コンメンタール６—新株予約権§§236–294』16頁〔江頭憲治郎執筆〕(2009)。"
             },
             {
-              "code": "5.7.4",
-              "name": "祝賀論文集",
-              "description": ["一般格式如下，但下列特殊類型請參照範例。"],
-              "format": "{$author}｢{$articleTitle}｣{$honoree}先生古稀記念『{$bookTitle}』{$page}頁({$year})。",
+              "type": "祝賀論文集",
               "example": "平井宜雄｢債権者代位権の理論的位置—解約返戻金支払請求権の差押および代位請求を手がかりとして｣加藤一郎先生古稀記念『現代社会と民法学の動向〔下〕—民法一般』223頁(1992)。"
             }
           ]
@@ -845,17 +817,13 @@
         {
           "code": "5.8",
           "name": "判例研究",
-          "rule": [
+          "multipleTypeExample": [
             {
-              "code": "5.8.1",
-              "name": "期刊型",
-              "format": "{$author}｢{$noteTitle}[{$court}{$decisionDate}判決]｣{$journal}{$volume}巻{$issue}号{$page}頁({$year})。",
+              "type": "期刊型",
               "example": "髙部眞規子｢民事再生法上の共益債権を弁済により代位した者が民事再生手続によることなくこれを行使することの可否[大阪地裁平成21.9.4判決]｣金融法務事情58巻11号26-37頁(2010)。"
             },
             {
-              "code": "5.8.2",
-              "name": "單行本型",
-              "format": "{$editor}編著『{$bookTitle}』{$page}頁({$year})。",
+              "type": "單行本型",
               "example": "東京・大阪医療訴訟研究会編著『医療訴訟ケースファイルVol.3』127頁(2010)。"
             }
           ]
@@ -869,15 +837,19 @@
         {
           "code": "5.10",
           "name": "參照前註",
-          "description": "若同一註釋中引用同一作者之多篇期刊論文，例如連載論文時可增加簡略篇名為：作者姓名・前掲注(N)「簡略篇名」N頁。如文獻同時有編者與著者，則引用前註時僅列出著者。",
+          "description": [
+            "作者姓名・前掲注(N)N頁。",
+            "若同一註釋中引用同一作者之多篇期刊論文，例如連載論文時可增加簡略篇名為：作者姓名・前掲注(N)「簡略篇名」N頁。",
+            "如文獻同時有編者與著者，則引用前註時僅列出著者。",
+            "【例】引用<sup>16</sup><span class=\"ja-text\" lang=\"ja\">碓井光明「行政上の義務履行確保＜総会報告＞（第60回総会行政の実効性確保）」公法58号141頁(1996)</span>時："
+          ],
           "format": "{$author}・前掲注({$noteNumber}){$page}頁。",
           "example": "碓井光明・前掲注(16)141頁。"
         },
         {
           "code": "5.11",
           "name": "網路文獻",
-          "description": "網路文獻仍以中文文獻 2.15 部分為主，僅「最後瀏覽日」使用中文字型。",
-          "format": "（依中文文獻 2.15 之格式，僅「最後瀏覽日」使用中文字型）",
+          "description": "網路文獻仍以中文文獻 2.15 部分為主，僅「最後瀏覽日」使用中文字型。特殊類型請參照以下範例。",
           "example": "法務省法制審議会，民法（債権関係）部会第68回会議議事録，<span lang=\"zh-Hant-TW\">頁33（鹿野幹事發言）</span>，https://www.moj.go.jp/content/000113298.pdf（<span lang=\"zh-Hant-TW\">最後瀏覽日：</span>2025/07/11）。"
         }
       ]
