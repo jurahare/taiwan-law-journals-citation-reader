@@ -495,7 +495,14 @@
             },
             {
               "code": "4.1.5",
-              "description": "文獻之作者與編者，均僅呈現姓氏，如姓氏相同，再標示名字。"
+              "description": "文獻之作者與編者，均僅呈現姓氏，如姓氏相同，再標示名字。",
+              "example": [
+                "Zimmermann, Frank, Die Verwertbarkeit von Auslandsbeweisen im Lichte der EncroChat-Ermittlungen, ZfIStW 2022, 173.",
+                "Zimmermann, Till, Die Abgrenzung von Terrorismus und Kriegsverbrechen als (völker-)strafrechtliche Herausforderung, GA 2022, 195.",
+                "Kirchhof, Paul, § 119 C. Sonderabgaben, in: Isensee/Kirchhof (Hrsg.), Handbuch des Staatsrechts, Band V, 3. Aufl., 2007",
+                "Kirchhof, Ferdinand, Die Kooperation zwischen Bundesverfassungsgericht und Europäischen Gerichtshof. Addierung oder Optimierung des Grundrechtsschutzes?,  in: Herdegen (Hrsg.), Staatsrecht und Politik. Festschrift für Roman Herzog zum 75. Geburtstag, 2009, S. 155-171.",
+                "Kirchhof, Gregor, Intertemporale Freiheitssicherung. Klimaschutz - Sozialsysteme - Staatsverschuldung. Über einen notwendigen Grundrechtsschutz in der Zeit und seine Grenzen, 2022."
+              ]
             }
           ]
         },
