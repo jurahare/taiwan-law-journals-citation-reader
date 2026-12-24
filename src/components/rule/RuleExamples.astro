@@ -23,18 +23,11 @@ const id = `${anchorId(rule.code)}-example`
     <ExampleList items={items} lang={lang} />
   </div>
 ))}
-{multipleTypeExample && (
-  <div role="group" aria-labelledby={`${id}-types`}>
-    <p class="jh-example-heading" id={`${id}-types`}>
-      範例
+{multipleTypeExample?.map((group, index) => (
+  <div role="group" aria-labelledby={`${id}-type-${index}`}>
+    <p class="jh-example-label" id={`${id}-type-${index}`}>
+      {group.type}
     </p>
-    {multipleTypeExample.map((group, index) => (
-      <div role="group" aria-labelledby={`${id}-type-${index}`}>
-        <p class="jh-example-label" id={`${id}-type-${index}`}>
-          {group.type}
-        </p>
-        <ExampleList items={group.example} lang={lang} />
-      </div>
-    ))}
+    <ExampleList items={group.example} lang={lang} />
   </div>
-)}
+))}
