@@ -7,7 +7,7 @@ export interface RuleNode {
   name?: string
   description?: string | string[]
   format?: string | string[]
-  example?: string | string[] | Record<string, string | string[]>
+  example?: string | string[]
   multipleTypeExample?: { type: string; example: string | string[] }[]
   webNote?: string
   rule?: RuleNode[]
@@ -19,7 +19,7 @@ export const ruleSchema: z.ZodType<RuleNode> = z.lazy(() =>
     name: z.string().optional(),
     description: text.optional(),
     format: text.optional(),
-    example: z.union([text, z.record(z.string(), text)]).optional(),
+    example: text.optional(),
     multipleTypeExample: z.array(z.strictObject({ type: z.string(), example: text })).optional(),
     webNote: z.string().optional(),
     rule: z.array(ruleSchema).optional(),

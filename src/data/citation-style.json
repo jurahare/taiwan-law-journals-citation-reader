@@ -525,15 +525,23 @@
           "name": "判決",
           "description": "依德國習慣（大致可分為完整裁判字號、裁判彙編、期刊收錄三種）。",
           "format": "{$court}, {$decisionType} {$date} - {$caseNumber} -, Rn. {$pinpoint}.",
-          "example": {
-            "單一判決引用範例": [
-              "BVerfG, Beschluss des Zweiten Senats vom 17. März 2025 - 2 BvE 7/25 -, Rn. 1-7.",
-              "OLG München, Urteil v. 13. 01. 2011 - 29 U 4615/09.",
-              "BVerfGE 115, 320, 324 ff.",
-              "BVerfG, DÖV 2008, 56, 57."
-            ],
-            "複數判決引用範例": ["BVerfG, DÖV 2008, 56, 57; DÖV 2012, 12; DÖV 2025, 56, 57."]
-          }
+          "multipleTypeExample": [
+            {
+              "type": "單一判決引用範例",
+              "example": [
+                "BVerfG, Beschluss des Zweiten Senats vom 17. März 2025 - 2 BvE 7/25 -, Rn. 1-7.",
+                "OLG München, Urteil v. 13. 01. 2011 - 29 U 4615/09.",
+                "BVerfGE 115, 320, 324 ff.",
+                "BVerfG, DÖV 2008, 56, 57."
+              ]
+            },
+            {
+              "type": "複數判決引用範例",
+              "example": [
+                "BVerfG, DÖV 2008, 56, 57; DÖV 2012, 12; DÖV 2025, 56, 57."
+              ]
+            }
+          ]
         },
         {
           "code": "4.4",
@@ -1004,21 +1012,27 @@
             "作為主要參考資料引用時：作者|, 篇名|, 刊名| 出版月以數字表示 年YYYY|, 期(n° X)|, 編號（若有）| 頁.",
             "附帶引用時（法令判解之介紹、評釋等）：刊名| 出版月縮寫 年 YYYY|, 期(n° X)|, 專欄別|, 頁或編號|, 論文分類（若需要）|, 作者（若需要）."
           ],
-          "example": {
-            "作為主要參考資料引用時": [
-              "L. Cadiet, Le principe de loyauté devant le juge civil et le juge commercial, Procédures 2015, dossier 10.",
-              "P. Hurlin-Sanchez, Répartition des sièges dans les intercommunalités, le calme avant la tempête?, CFP 2014, n° 344, 54.",
-              "P. Lagarde, Les principes de base du nouveau règlement européen sur les successions, Rev. Crit. DIP 2014, 700."
-            ],
-            "附帶引用時": [
-              "AJDA 2015, 100.",
-              "CFP 2014, n° 344, 54.",
-              "Comm. com. électr. 2010, repère 10.",
-              "D. 2015, Pan., 100, obs. E. Chevrier.",
-              "JCP G 2006, doctr. 100.",
-              "RLDI 2015/2, n° 100."
-            ]
-          }
+          "multipleTypeExample": [
+            {
+              "type": "作為主要參考資料引用時",
+              "example": [
+                "L. Cadiet, Le principe de loyauté devant le juge civil et le juge commercial, Procédures 2015, dossier 10.",
+                "P. Hurlin-Sanchez, Répartition des sièges dans les intercommunalités, le calme avant la tempête?, CFP 2014, n° 344, 54.",
+                "P. Lagarde, Les principes de base du nouveau règlement européen sur les successions, Rev. Crit. DIP 2014, 700."
+              ]
+            },
+            {
+              "type": "附帶引用時",
+              "example": [
+                "AJDA 2015, 100.",
+                "CFP 2014, n° 344, 54.",
+                "Comm. com. électr. 2010, repère 10.",
+                "D. 2015, Pan., 100, obs. E. Chevrier.",
+                "JCP G 2006, doctr. 100.",
+                "RLDI 2015/2, n° 100."
+              ]
+            }
+          ]
         },
         {
           "code": "6.8",
@@ -1044,11 +1058,20 @@
           "name": "學位論文",
           "description": "作者|, 論文類型thèse/mémoire|, 出版年YYYY|, 出版社或學術機構|, 已出版時的序言作者[préf.]|, 未出版論文的學位名|, 頁.",
           "format": "{$author}, {$thesisType}（thèse/mémoire）, {$year}, {$institutionOrPublisher}, {$prefaceAuthor}[préf.]（已出版時）, {$degreeName}（未出版時）, {$page}.",
-          "example": {
-            "已出版博士論文": "B. Defoort, La décision administrative, thèse, 2015, LGDJ, 706.",
-            "已出版有序言": "J. Laurent, La propriété des droits, thèse, 2012, LGDJ, préf. T. Revet, 68.",
-            "未出版碩士論文": "N. Mathe, La fraude à la TVA, mémoire, 2011, Université Toulouse 1 Capitole, Master 2 Droit fondamental des affaires."
-          }
+          "multipleTypeExample": [
+            {
+              "type": "已出版博士論文",
+              "example": "B. Defoort, La décision administrative, thèse, 2015, LGDJ, 706."
+            },
+            {
+              "type": "已出版有序言",
+              "example": "J. Laurent, La propriété des droits, thèse, 2012, LGDJ, préf. T. Revet, 68."
+            },
+            {
+              "type": "未出版碩士論文",
+              "example": "N. Mathe, La fraude à la TVA, mémoire, 2011, Université Toulouse 1 Capitole, Master 2 Droit fondamental des affaires."
+            }
+          ]
         },
         {
           "code": "6.11",
@@ -1078,17 +1101,23 @@
           "code": "6.13",
           "name": "電子資源",
           "format": "{$author}, {$title}, {$platform}, {$section}.",
-          "example": {
-            "作為主要參考資料引用時": [
-              "D. Legeais, Contrats de distribution, JCl. Commercial, Synthèse 50.",
-              "T. Simon, Focus Petit guide de survie des POS, Actualités, Légibase Urbanisme, 1er oct. 2015."
-            ],
-            "附帶引用": [
-              "Dalloz actualité, 1er févr. 2015, obs. E. Chevrier.",
-              "www.elnet.fr",
-              "Légibase Etat civil, Fiche pratique Déclaration de naissance, 8 oct. 2015."
-            ]
-          }
+          "multipleTypeExample": [
+            {
+              "type": "作為主要參考資料引用時",
+              "example": [
+                "D. Legeais, Contrats de distribution, JCl. Commercial, Synthèse 50.",
+                "T. Simon, Focus Petit guide de survie des POS, Actualités, Légibase Urbanisme, 1er oct. 2015."
+              ]
+            },
+            {
+              "type": "附帶引用",
+              "example": [
+                "Dalloz actualité, 1er févr. 2015, obs. E. Chevrier.",
+                "www.elnet.fr",
+                "Légibase Etat civil, Fiche pratique Déclaration de naissance, 8 oct. 2015."
+              ]
+            }
+          ]
         },
         {
           "code": "6.14",

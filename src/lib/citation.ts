@@ -45,12 +45,9 @@ export function tocOf(node: RuleNode): TocEntry[] {
 }
 
 function htmlStrings(node: RuleNode): string[] {
-  const example = node.example
   return [
     ...asArray(node.description),
-    ...(typeof example === 'string' || Array.isArray(example)
-      ? asArray(example)
-      : Object.values(example ?? {}).flatMap(asArray)),
+    ...asArray(node.example),
     ...(node.multipleTypeExample ?? []).flatMap((group) => asArray(group.example)),
   ]
 }
