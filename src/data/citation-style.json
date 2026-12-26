@@ -606,7 +606,7 @@
             {
               "code": "4.11.1",
               "name": "作者可考",
-              "format": "{$authorSurname}，{$translator} (Übers.), {$editor} (Hrsg.), {$translatedTitle} ({$originalTitle}), {$year}, S. {$page或段碼Rn}.",
+              "format": "{$authorSurname}, {$translator} (Übers.), {$editor} (Hrsg.), {$translatedTitle} ({$originalTitle}), {$year}, S. {$page或段碼Rn}.",
               "example": "Locke, Hoffmann (Übers.), Euchner (Hrsg.), Zwei Abhandlungen über die Regierung (Two Treatises of Government), 1977, S. 69."
             },
             {
@@ -1045,7 +1045,7 @@
           "code": "6.9",
           "name": "專書",
           "description": "作者或編者(dir)|, 書名|, 出版年YYYY|, 譯者（若有）[trad.]|, 卷冊（若有）|, 版次éd.|, 出版年YYYY|, 頁.",
-          "format": "{$author} [Or {$Editor} (dir)], {$bookTitle}, {$translator}[trad.]（若有）, {$volume}（若有）, {$edition} éd., {$year}, {$page}.",
+          "format": "{$author} [Or {$editor} (dir)], {$bookTitle}, {$translator}[trad.]（若有）, {$volume}（若有）, {$edition} éd., {$year}, {$page}.",
           "example": [
             "P.-Y. Gautier, Propriété littéraire et artistique, vol. 1, 9e éd., 2015, 357.",
             "G. Raymond (dir.), Droit de la consommation, 3e éd., 2015, 456.",
@@ -1123,7 +1123,7 @@
           "code": "6.14",
           "name": "前註引用",
           "description": "作者姓(nom), <span class=\"italic\">supra</span> note N|, 頁.",
-          "format": "{$authorSurname}, supra note {$noteNumber}, {$page}.",
+          "format": "{$authorSurname}, <span class=\"italic\">supra</span> note {$noteNumber}, {$page}.",
           "example": "Hurlin-Sanchez, <span class=\"italic\">supra</span> note 23, 55.",
           "webNote": "原文件【格式】項下，作者姓後的逗號與斜體 supra 字樣間並沒有空格，本網站逕予加上。範例中的 supra 亦為斜體。"
         }
