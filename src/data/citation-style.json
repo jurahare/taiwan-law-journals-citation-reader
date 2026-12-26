@@ -407,8 +407,9 @@
           "format": "{$author}, <span class=\"italic\">{$articleTitle}</span>, {$volume} <span class=\"smallcaps\">{$journalAbbrev}</span> {$startPage}, {$pinpointPage} ({$year}).",
           "example": [
             "Charles A. Reich, <span class=\"italic\">The New Property</span>, 73 <span class=\"smallcaps\">Yale L.J.</span> 733, 737-38 (1964).",
-            "Reva B. Siegel, “<span class=\"italic\">The Rule of Love</span>”<span class=\"italic\">: Wife Beating as Prerogative and Privacy,</span> 105 <span class=\"smallcaps\">Yale L. J.</span> 2117 (1995)."
-          ]
+            "Reva B. Siegel, “<span class=\"italic\">The Rule of Love</span>”<span class=\"italic\">: Wife Beating as Prerogative and Privacy,</span> 105 <span class=\"smallcaps\">Yale L.J.</span> 2117 (1995)."
+          ],
+          "webNote": "第 2 則範例的期刊名縮寫，原文件作「Yale L. J.」，與第 1 則範例的「Yale L.J.」不一致。依 The Bluebook 規則 6.1(a)，相鄰的單一大寫字母縮寫之間不空格，可知前者應屬錯誤，本網站逕予更正為「Yale L.J.」。"
         },
         {
           "code": "3.6",
@@ -447,7 +448,7 @@
           "format": "{$author} [如適用], <span class=\"italic\">{$articleTitle}</span> [如適用], <span class=\"smallcaps\">{$siteName}</span> ({$date} [如適用]), {$url} (last visited {$accessDate} [如適用]).",
           "description": [
             "該網站本身會持續更新資訊，則放上last visited，該引用文獻本身有發表時間則不須。",
-            "作者[如適用],文章名[斜體] [如適用], 網站名[小型大寫字] (日期[如適用]), 網址 (last visited YYYY/MM/DD [如適用]).",
+            "作者[如適用], 文章名[斜體] [如適用], 網站名[小型大寫字] (日期[如適用]), 網址 (last visited YYYY/MM/DD [如適用]).",
             "如文獻屬於working paper，則無須列出working paper系列名稱及編號。"
           ],
           "multipleTypeExample": [
@@ -465,7 +466,8 @@
               "type": "working paper範例",
               "example": "Jens Frankenreiter, Talia B. Gillis &amp; Eric L. Talley, <span class=\"italic\">Sex &amp; Startups</span> 25–29, <span class=\"smallcaps\">SSRN</span> (2025/06/18), https://ssrn.com/abstract=4730878."
             }
-          ]
+          ],
+          "webNote": "原文件的格式說明作「作者[如適用],文章名」，逗號後沒有空格，與同一格式中其他逗號後均有空格不一致，應屬疏漏，本網站逕予加上。"
         }
       ]
     },
@@ -499,10 +501,11 @@
               "example": [
                 "Zimmermann, Frank, Die Verwertbarkeit von Auslandsbeweisen im Lichte der EncroChat-Ermittlungen, ZfIStW 2022, 173.",
                 "Zimmermann, Till, Die Abgrenzung von Terrorismus und Kriegsverbrechen als (völker-)strafrechtliche Herausforderung, GA 2022, 195.",
-                "Kirchhof, Paul, § 119 C. Sonderabgaben, in: Isensee/Kirchhof (Hrsg.), Handbuch des Staatsrechts, Band V, 3. Aufl., 2007",
-                "Kirchhof, Ferdinand, Die Kooperation zwischen Bundesverfassungsgericht und Europäischen Gerichtshof. Addierung oder Optimierung des Grundrechtsschutzes?,  in: Herdegen (Hrsg.), Staatsrecht und Politik. Festschrift für Roman Herzog zum 75. Geburtstag, 2009, S. 155-171.",
+                "Kirchhof, Paul, § 119 C. Sonderabgaben, in: Isensee/Kirchhof (Hrsg.), Handbuch des Staatsrechts, Band V, 3. Aufl., 2007.",
+                "Kirchhof, Ferdinand, Die Kooperation zwischen Bundesverfassungsgericht und Europäischen Gerichtshof. Addierung oder Optimierung des Grundrechtsschutzes?, in: Herdegen (Hrsg.), Staatsrecht und Politik. Festschrift für Roman Herzog zum 75. Geburtstag, 2009, S. 155-171.",
                 "Kirchhof, Gregor, Intertemporale Freiheitssicherung. Klimaschutz - Sozialsysteme - Staatsverschuldung. Über einen notwendigen Grundrechtsschutz in der Zeit und seine Grenzen, 2022."
-              ]
+              ],
+              "webNote": "原文件第 3 則範例（Kirchhof, Paul）結尾沒有句點，與其他範例不一致，應屬疏漏，本網站逕予加上；第 4 則範例（Kirchhof, Ferdinand）的「Grundrechtsschutzes?,」與「in:」之間有兩個空格，應屬誤植，本網站逕予改為一個。"
             }
           ]
         },
@@ -590,7 +593,8 @@
           "code": "4.9",
           "name": "轉引著",
           "format": "{$sourceA}. 轉引自{$sourceB}.",
-          "example": "Weber, Die Dienst-und Leistungspflichten der Deutschen, 1943, S. 88. <span lang=\"zh-Hant-TW\">轉引自</span>Jakob, Sonderabgaben-Fremdkörper im Steuerstaat?, in: Kirchhof/Offerhaus/Schöberle (Hrsg.), Steuerrecht-Verfassungsrecht-Finanzpolitik: Festschrift für Franz Klein, 1994, S. 664."
+          "example": "Weber, Die Dienst- und Leistungspflichten der Deutschen, 1943, S. 88. <span lang=\"zh-Hant-TW\">轉引自</span>Jakob, Sonderabgaben-Fremdkörper im Steuerstaat?, in: Kirchhof/Offerhaus/Schöberle (Hrsg.), Steuerrecht-Verfassungsrecht-Finanzpolitik: Festschrift für Franz Klein, 1994, S. 664.",
+          "webNote": "原文件作「Dienst-und」，連字號後沒有空格。惟 2026年5月18日版的德文組格式修正對照表中，此處是有空格的，且「Dienst-」是「Dienstpflichten」的省略形式，依德文正寫法，連字號後應空一格，可知應屬疏漏，本網站逕予更正為「Dienst- und」。"
         },
         {
           "code": "4.10",
@@ -718,7 +722,8 @@
                 },
                 {
                   "code": "5.1.2.9",
-                  "description": "使用中黑點（<span class=\"ja-text\" lang=\"ja\">．</span>）取代<span class=\"ja-text\" lang=\"ja\">=</span>（多位作者、「<span class=\"ja-text\" lang=\"ja\">国家73巻7=8号1頁</span>」應作「<span class=\"ja-text\" lang=\"ja\">国家73巻7・8号1頁</span>」）。"
+                  "description": "使用中黑點（<span class=\"ja-text\" lang=\"ja\">・</span>）取代<span class=\"ja-text\" lang=\"ja\">=</span>（多位作者、「<span class=\"ja-text\" lang=\"ja\">国家73巻7=8号1頁</span>」應作「<span class=\"ja-text\" lang=\"ja\">国家73巻7・8号1頁</span>」）。",
+                  "webNote": "「使用中黑點」後的括號內，原文件作「．」，這是全形句點（U+FF0E），並非中黑點（U+30FB）。同條範例「7・8号」使用的即是中黑點，可知應屬誤植，本網站逕予更正為「・」。"
                 },
                 {
                   "code": "5.1.2.10",
@@ -815,7 +820,7 @@
             {
               "type": "講座（參照期刊論文。代表編者與單篇作者為同一人時，仍分別記載）",
               "example": [
-                "土井真一「日本国憲法と国民の司法参加—法の支配の担い手に関する覚書」土井真一編『岩波講座憲法４変容：する統治システム』235頁(2007)。",
+                "土井真一「日本国憲法と国民の司法参加—法の支配の担い手に関する覚書」土井真一編『岩波講座憲法４：変容する統治システム』235頁(2007)。",
                 "梶村太市「和解・調停と要件事実」伊藤滋夫ほか編『民事要件事実講座（２）—総論（２）』210頁(2005)。"
               ]
             },
@@ -827,7 +832,8 @@
               "type": "祝賀論文集",
               "example": "平井宜雄｢債権者代位権の理論的位置—解約返戻金支払請求権の差押および代位請求を手がかりとして｣加藤一郎先生古稀記念『現代社会と民法学の動向〔下〕—民法一般』223頁(1992)。"
             }
-          ]
+          ],
+          "webNote": "「講座」類第 1 則範例的書名，原文件作「岩波講座憲法４変容：する統治システム」。惟該書的系列名稱是「岩波講座憲法４」，副標題是「変容する統治システム」，「変容」應屬副標題（參見張永宏，論國民參與刑事審判制度的合憲性爭議——以日本裁判員制度之相關合憲性討論為借鏡，政大法學評論，134期，頁242註22，2013年，亦引用同一文獻），可知冒號位置應屬誤植，本網站逕予更正為「岩波講座憲法４：変容する統治システム」。"
         },
         {
           "code": "5.8",
