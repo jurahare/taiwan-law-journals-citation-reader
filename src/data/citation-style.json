@@ -784,7 +784,7 @@
         {
           "code": "5.5",
           "name": "翻譯",
-          "description": "作者姓名著（譯者姓名<span class=\"ja-text\" lang=\"ja\">訳</span>）『書名』<span class=\"ja-text\" lang=\"ja\">N頁（N版，発行年YYYY）</span>或(発行年YYYY)</span>。",
+          "description": "作者姓名著（譯者姓名<span class=\"ja-text\" lang=\"ja\">訳</span>）『書名』<span class=\"ja-text\" lang=\"ja\">N頁（N版，発行年YYYY）</span>或<span class=\"ja-text\" lang=\"ja\">(発行年YYYY)</span>。",
           "format": "{$author}著（{$translator}訳）『{$bookTitle}』{$page}頁（{$edition}版，発行年{$year}）。",
           "example": "オッコー・ベーレンツ著（河上正二訳）『歴史の中の民法—ローマ法との対話』73頁(2001)。"
         },
@@ -792,7 +792,7 @@
           "code": "5.6",
           "name": "期刊論文",
           "description": [
-            "作者姓名「篇名」刊名N巻（若有）N号N頁(発行年YYYY)。",
+            "作者姓名「篇名」刊名<span class=\"ja-text\" lang=\"ja\">N巻</span>（若有）<span class=\"ja-text\" lang=\"ja\">N号N頁(発行年YYYY)</span>。",
             "引用全篇時需載明起迄頁，不使用以下。若已另行結集成書，應選擇其中一個版本引用。"
           ],
           "format": "{$author}「{$articleTitle}」{$journal}{$volume}巻（若有）{$issue}号{$page}頁(発行年{$year})。",
@@ -805,7 +805,7 @@
           "code": "5.7",
           "name": "專書論文",
           "description": [
-            "一般：作者姓名「篇名」編（著）者名『書名』N頁(発行年YYYY)。","但下列特殊類型請參照範例。"
+            "一般：作者姓名「篇名」編（著）者名『書名』<span class=\"ja-text\" lang=\"ja\">N頁(発行年YYYY)</span>。","但下列特殊類型請參照範例。"
           ],
           "multipleTypeExample": [
             {
@@ -853,8 +853,8 @@
           "code": "5.10",
           "name": "參照前註",
           "description": [
-            "作者姓名・前掲注(N)N頁。",
-            "若同一註釋中引用同一作者之多篇期刊論文，例如連載論文時可增加簡略篇名為：作者姓名・前掲注(N)「簡略篇名」N頁。",
+            "作者姓名<span class=\"ja-text\" lang=\"ja\">・前掲注(N)N頁</span>。",
+            "若同一註釋中引用同一作者之多篇期刊論文，例如連載論文時可增加簡略篇名為：作者姓名<span class=\"ja-text\" lang=\"ja\">・前掲注(N)</span>「簡略篇名」<span class=\"ja-text\" lang=\"ja\">N頁</span>。",
             "如文獻同時有編者與著者，則引用前註時僅列出著者。",
             "【例】引用<sup>16</sup><span class=\"ja-text\" lang=\"ja\">碓井光明「行政上の義務履行確保＜総会報告＞（第60回総会行政の実効性確保）」公法58号141頁(1996)</span>時："
           ],
